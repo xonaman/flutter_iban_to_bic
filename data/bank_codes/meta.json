@@ -11,19 +11,19 @@
   "BE": {
     "publisher": "National Bank of Belgium (NBB)",
     "sourceUrl": "https://www.nbb.be/doc/be/be/protocol/full_list_current.xlsx",
-    "retrievedOn": "2026-10-29",
-    "effectiveFrom": "2026-09-01",
+    "retrievedOn": "2026-12-14",
+    "effectiveFrom": "2026-12-11",
     "validUntil": null,
     "sha256": "15a66e0b29ca86db0ffc7b8ceb00aae809889bb13fd491221093d289d6246f77",
     "notes": null
   },
   "DE": {
     "publisher": "Deutsche Bundesbank",
-    "sourceUrl": "https://www.bundesbank.de/resource/blob/602632/3a97fff9893732591adbbfcb70c1c4e8/472B63F073F071307366337C94F8C870/blz-aktuell-txt-data.txt",
-    "retrievedOn": "2026-10-29",
-    "effectiveFrom": "2026-09-07",
-    "validUntil": "2026-12-06",
-    "sha256": "9def2c271856cbe1a540d3482e2c949544cf31a1be006f29961cc6917148709c",
+    "sourceUrl": "https://www.bundesbank.de/resource/blob/602632/1eec9c7e103a692143b3f0b93223c71e/472B63F073F071307366337C94F8C870/blz-aktuell-txt-data.txt",
+    "retrievedOn": "2026-12-14",
+    "effectiveFrom": "2026-12-07",
+    "validUntil": "2027-03-07",
+    "sha256": "69553de8da72393d53d032ed55e141648bc8964e15ed41ce6d64dd66fd185ad4",
     "notes": null
   },
   "ES": {

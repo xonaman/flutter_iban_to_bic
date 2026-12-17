@@ -12,7 +12,7 @@
 {"code":"10014000","bic":"SWNBDEBBXXX","bankName":"Swan Zweigniederlassung Deutschland","bankShortName":"Swan Zndl Deutschland","bankPostcode":"10178","bankLocation":"Berlin"}
 {"code":"10014001","bic":"SWNBDEBBXXX","bankName":"Swan Zweigniederlassung Deutschland (Geschäftsfeld)","bankShortName":"Swan Zndl Deutschland","bankPostcode":"10178","bankLocation":"Berlin"}
 {"code":"10017997","bic":"HOLVDEB1XXX","bankName":"Holvi Payment Services Zweigniederlassung Deutschland","bankShortName":"Holvi - Berlin","bankPostcode":"10967","bankLocation":"Berlin"}
-{"code":"10018000","bic":"FNOMDEB2XXX","bankName":"Finom Payments Zweigniederlassung Deutschland","bankShortName":"Finom Payments","bankPostcode":"10115","bankLocation":"Berlin"}
+{"code":"10018000","bic":"FNOMDEB2XXX","bankName":"Finom Payments Zweigniederlassung Deutschland","bankShortName":"Finom Payments","bankPostcode":"10179","bankLocation":"Berlin"}
 {"code":"10019000","bic":"ADYBDEB2XXX","bankName":"Adyen, German Branch","bankShortName":"Adyen Deutschland, Berlin","bankPostcode":"10117","bankLocation":"Berlin"}
 {"code":"10020200","bic":"BHFBDEFF100","bankName":"ODDO BHF","bankShortName":"ODDO BHF Berlin","bankPostcode":"10117","bankLocation":"Berlin"}
 {"code":"10020500","bic":"BFSWDE33BER","bankName":"SozialBank","bankShortName":"SozialBank Berlin","bankPostcode":"10178","bankLocation":"Berlin"}
@@ -69,6 +69,7 @@
 {"code":"10110300","bic":"MACODEB1XXX","bankName":"Westend Bank","bankShortName":"Westend Bank","bankPostcode":"60599","bankLocation":"Frankfurt am Main"}
 {"code":"10110400","bic":"IBBBDEBBXXX","bankName":"Investitionsbank Berlin","bankShortName":"Investitionsbank Berlin","bankPostcode":"10702","bankLocation":"Berlin"}
 {"code":"10110600","bic":"QUBKDEBBXXX","bankName":"Quirin Privatbank","bankShortName":"Quirin Privatbank Berlin","bankPostcode":"10711","bankLocation":"Berlin"}
+{"code":"10110601","bic":"QUBKDEB2XXX","bankName":"Quirin Privatbank","bankShortName":"Quirin Privatbank in Berlin","bankPostcode":"10711","bankLocation":"Berlin"}
 {"code":"10120100","bic":"WELADED1WBB","bankName":"Weberbank","bankShortName":"Weberbank","bankPostcode":"10893","bankLocation":"Berlin"}
 {"code":"10130600","bic":"ISBKDEFXXXX","bankName":"Isbank Fil Berlin","bankShortName":"Isbank Berlin","bankPostcode":"13353","bankLocation":"Berlin"}
 {"code":"10130800","bic":"BIWBDE33XXX","bankName":"flatexDEGIRO Bank","bankShortName":"flatex Bank, Frankfurt","bankPostcode":"60312","bankLocation":"Frankfurt am Main"}
@@ -250,7 +251,7 @@
 {"code":"20120600","bic":"GOGODEH1XXX","bankName":"Goyer & Göppel","bankShortName":"Goyer & Göppel Hamburg","bankPostcode":"20354","bankLocation":"Hamburg"}
 {"code":"20120700","bic":"HSTBDEHHXXX","bankName":"Hanseatic Bank","bankShortName":"Hanseatic Bank Hamburg","bankPostcode":"22309","bankLocation":"Hamburg"}
 {"code":"20130400","bic":"GREBDEH1XXX","bankName":"GRENKE BANK","bankShortName":"GRENKE BANK","bankPostcode":"76532","bankLocation":"Baden-Baden"}
-{"code":"20130600","bic":"BARCDEHAXXX","bankName":"BAWAG Niederlassung Deutschland","bankShortName":"BAWAG Niederlassung DE","bankPostcode":"22761","bankLocation":"Hamburg"}
+{"code":"20130600","bic":"SWBSDEHAXXX","bankName":"BAWAG Niederlassung Deutschland","bankShortName":"BAWAG Niederlassung DE","bankPostcode":"22761","bankLocation":"Hamburg"}
 {"code":"20133300","bic":"SCFBDE33XXX","bankName":"Openbank Deutschland","bankShortName":"Openbank","bankPostcode":"41061","bankLocation":"Mönchengladbach"}
 {"code":"20190003","bic":"GENODEF1HH2","bankName":"Hamburger Volksbank","bankShortName":"Hamburger Volksbank","bankPostcode":"20097","bankLocation":"Hamburg"}
 {"code":"20190077","bic":"GENODEF1HH2","bankName":"Hamburger Volksbank (Gf GAA)","bankShortName":"Hamburger Volksbank Gf GAA","bankPostcode":"20097","bankLocation":"Hamburg"}
@@ -263,7 +264,7 @@
 {"code":"20220100","bic":"DNBADEHXXXX","bankName":"DNB Bank ASA - Filiale Deutschland","bankShortName":"DNB Bank","bankPostcode":"20354","bankLocation":"Hamburg"}
 {"code":"20220800","bic":"SXPYDEHHXXX","bankName":"Banking Circle - German Branch","bankShortName":"Banking Circle Germany","bankPostcode":"80333","bankLocation":"München"}
 {"code":"20230300","bic":"OSCBDEH1XXX","bankName":"Otto M. Schröder Bank","bankShortName":"Otto M. Schröder Bank","bankPostcode":"20355","bankLocation":"Hamburg"}
-{"code":"20230600","bic":"ISBKDEFXXXX","bankName":"Isbank Berlin","bankShortName":"Isbank Berlin","bankPostcode":"13353","bankLocation":"Berlin"}
+{"code":"20230600","bic":"ISBKDEFXXXX","bankName":"Isbank Filiale Berlin","bankShortName":"Isbank Filiale Berlin","bankPostcode":"13353","bankLocation":"Berlin"}
 {"code":"20230800","bic":"MHSBDEHBXXX","bankName":"Sutor Bank","bankShortName":"Sutor Bank Hamburg","bankPostcode":"20433","bankLocation":"Hamburg"}
 {"code":"20310300","bic":"EIHBDEHHXXX","bankName":"Europäisch-Iranische Handelsbank","bankShortName":"Europ-Iran Handelsbk Hambg","bankPostcode":"20095","bankLocation":"Hamburg"}
 {"code":"20690500","bic":"GENODEF1S11","bankName":"Sparda-Bank Hamburg","bankShortName":"Sparda-Bank Hamburg","bankPostcode":"22704","bankLocation":"Hamburg"}
@@ -397,7 +398,7 @@
 {"code":"21452030","bic":"NOLADE21HWS","bankName":"Sparkasse Hohenwestedt -alt-","bankShortName":"Spk Hohenwestedt -alt-","bankPostcode":"24594","bankLocation":"Hohenwestedt"}
 {"code":"21463603","bic":"GENODEF1NTO","bankName":"Volksbank-Raiffeisenbank im Kreis Rendsburg -alt-","bankShortName":"VB-Raiffbk i Kr Rendsb-alt-","bankPostcode":"24783","bankLocation":"Osterrönfeld"}
 {"code":"21464671","bic":"GENODEF1TOB","bankName":"Raiffeisenbank","bankShortName":"Raiffbk Todenbüttel","bankPostcode":"24819","bankLocation":"Todenbüttel"}
-{"code":"21480003","bic":"DRESDEFF214","bankName":"Commerzbank vormals Dresdner Bank","bankShortName":"Commerzbank Rendsburg","bankPostcode":"24757","bankLocation":"Rendsburg"}
+{"code":"21480003","bic":"DRESDEFF214","bankName":"Commerzbank vormals Dresdner Bank","bankShortName":"Commerzbank Rendsburg","bankPostcode":"24768","bankLocation":"Rendsburg"}
 {"code":"21510600","bic":"SYBKDE22XXX","bankName":"AL Sydbank Filiale Flensburg","bankShortName":"AL Sydbank Fil. Flensburg","bankPostcode":"24937","bankLocation":"Flensburg"}
 {"code":"21520100","bic":"UNBNDE21XXX","bankName":"Union-Bank Flensburg","bankShortName":"Union-Bank Flensburg","bankPostcode":"24937","bankLocation":"Flensburg"}
 {"code":"21540060","bic":"COBADEFFXXX","bankName":"Commerzbank","bankShortName":"Commerzbank Flensburg","bankPostcode":"24903","bankLocation":"Flensburg"}
@@ -511,7 +512,7 @@
 {"code":"25089220","bic":"DRESDEFFI09","bankName":"Commerzbank vormals Dresdner Bank ITGK","bankShortName":"Commerzbank ITGK Hannover","bankPostcode":"30002","bankLocation":"Hannover"}
 {"code":"25090300","bic":"GENODEF1BFS","bankName":"Bank für Schiffahrt (BFS) Fil d Ostfr VB Leer","bankShortName":"Bk f Schiffahrt Hannover","bankPostcode":"30175","bankLocation":"Hannover"}
 {"code":"25090500","bic":"GENODEF1S09","bankName":"Sparda-Bank Hannover","bankShortName":"Sparda-Bank Hannover","bankPostcode":"30159","bankLocation":"Hannover"}
-{"code":"25090900","bic":"GENODEF1P09","bankName":"PSD Bank","bankShortName":"PSD Bank Hannover","bankPostcode":"30016","bankLocation":"Hannover"}
+{"code":"25090900","bic":"GENODEF1P09","bankName":"PSD Bank -alt-","bankShortName":"PSD Bank Hannover -alt-","bankPostcode":"30016","bankLocation":"Hannover"}
 {"code":"25120510","bic":"BFSWDE33HAN","bankName":"SozialBank","bankShortName":"SozialBank Hannover","bankPostcode":"30005","bankLocation":"Hannover"}
 {"code":"25151270","bic":"NOLADE21BAH","bankName":"Stadtsparkasse Barsinghausen","bankShortName":"St Spk Barsinghausen","bankPostcode":"30890","bankLocation":"Barsinghausen"}
 {"code":"25151371","bic":"NOLADE21BUF","bankName":"Stadtsparkasse Burgdorf -alt-","bankShortName":"Stadtspk Burgdorf -alt-","bankPostcode":"31290","bankLocation":"Burgdorf"}
@@ -652,7 +653,7 @@
 {"code":"27020003","bic":"SKODDE21XXX","bankName":"Skoda Bank","bankShortName":"Skoda Bank","bankPostcode":"38093","bankLocation":"Braunschweig"}
 {"code":"27020004","bic":"ECBKDE21XXX","bankName":"AutoEuropa Bank","bankShortName":"AutoEuropa Bank","bankPostcode":"38112","bankLocation":"Braunschweig"}
 {"code":"27020800","bic":"SEATDE21XXX","bankName":"Seat Bank Zndl d Volkswagen Bank","bankShortName":"Seat Bank Braunschweig","bankPostcode":"38093","bankLocation":"Braunschweig"}
-{"code":"27032500","bic":"BCLSDE21XXX","bankName":"Bankhaus C. L. Seeliger","bankShortName":"Seeligerbank Wolfenbüttel","bankPostcode":"38300","bankLocation":"Wolfenbüttel"}
+{"code":"27032500","bic":"BCLSDE21XXX","bankName":"Bankhaus C. L. Seeliger","bankShortName":"Seeliger Bank","bankPostcode":"38300","bankLocation":"Wolfenbüttel"}
 {"code":"27040080","bic":"COBADEFFXXX","bankName":"Commerzbank","bankShortName":"Commerzbank Braunschweig","bankPostcode":"38022","bankLocation":"Braunschweig"}
 {"code":"27062290","bic":"GENODEF1BOH","bankName":"Volksbank Börßum-Hornburg","bankShortName":"Volksbank Börßum-Hornburg","bankPostcode":"38312","bankLocation":"Börßum"}
 {"code":"27070024","bic":"DEUTDEDB270","bankName":"Deutsche Bank","bankShortName":"Deutsche Bank","bankPostcode":"38022","bankLocation":"Braunschweig"}
@@ -703,8 +704,8 @@
 {"code":"28061679","bic":"GENODEF1DAM","bankName":"Volksbank Dammer Berge","bankShortName":"Volksbank Dammer Berge","bankPostcode":"49396","bankLocation":"Damme"}
 {"code":"28061822","bic":"GENODEF1EDE","bankName":"Oldenburger Volksbank","bankShortName":"Oldenburger Volksbank","bankPostcode":"26122","bankLocation":"Oldenburg (Oldb)"}
 {"code":"28062165","bic":"GENODEF1RSE","bankName":"Raiffeisenbank Rastede","bankShortName":"Raiffeisenbank Rastede","bankPostcode":"26170","bankLocation":"Rastede"}
-{"code":"28062249","bic":"GENODEF1HUD","bankName":"Vereinigte Volksbank","bankShortName":"Vereinigte Volksbank","bankPostcode":"27795","bankLocation":"Hude"}
-{"code":"28062299","bic":"GENODEF1HUD","bankName":"Vereinigte Volksbank GAA","bankShortName":"Vereinigte Volksbank GAA","bankPostcode":"27798","bankLocation":"Hude"}
+{"code":"28062249","bic":"GENODEF1HUD","bankName":"Vereinigte Volksbank","bankShortName":"Vereinigte Volksbank","bankPostcode":"27795","bankLocation":"Hude (Oldenburg)"}
+{"code":"28062299","bic":"GENODEF1HUD","bankName":"Vereinigte Volksbank GAA","bankShortName":"Vereinigte Volksbank GAA","bankPostcode":"27798","bankLocation":"Hude (Oldenburg)"}
 {"code":"28062560","bic":"GENODEF1LON","bankName":"Volksbank Lohne-Dinklage-Steinfeld-Mühlen","bankShortName":"VB Lohne-Dinkl-Steinf-Mühl","bankPostcode":"49379","bankLocation":"Lohne (Oldenburg)"}
 {"code":"28062740","bic":"GENODEF1GBH","bankName":"Volksbank Bookholzberg-Lemwerder -alt-","bankShortName":"VB Bookholzberg-Lemwer.-alt","bankPostcode":"27770","bankLocation":"Ganderkesee"}
 {"code":"28062913","bic":"GENODEF1BSL","bankName":"Volksbank Bösel -alt-","bankShortName":"Volksbank Bösel -alt-","bankPostcode":"26216","bankLocation":"Bösel"}
@@ -768,7 +769,7 @@
 {"code":"28521518","bic":"OLBODEH2XXX","bankName":"Oldenburgische Landesbank AG","bankShortName":"OLB AG Papenburg","bankPostcode":"26855","bankLocation":"Papenburg"}
 {"code":"28540034","bic":"COBADEFFXXX","bankName":"Commerzbank","bankShortName":"Commerzbank Leer Ostfriesld","bankPostcode":"26763","bankLocation":"Leer (Ostfriesland)"}
 {"code":"28550000","bic":"BRLADE21LER","bankName":"Sparkasse LeerWittmund","bankShortName":"Sparkasse LeerWittmund","bankPostcode":"26766","bankLocation":"Leer (Ostfriesland)"}
-{"code":"28562297","bic":"GENODEF1UPL","bankName":"Raiffeisen-Volksbank","bankShortName":"RVB Aurich","bankPostcode":"26589","bankLocation":"Aurich"}
+{"code":"28562297","bic":"GENODEF1UPL","bankName":"Raiffeisen-Volksbank","bankShortName":"RVB Aurich","bankPostcode":"26603","bankLocation":"Aurich"}
 {"code":"28562716","bic":"GENODEF1WEF","bankName":"Raiffeisenbank Flachsmeer","bankShortName":"Raiffbk Flachsmeer Westover","bankPostcode":"26810","bankLocation":"Westoverledingen"}
 {"code":"28562863","bic":"GENODEF1HTL","bankName":"Raiffeisenbank Moormerland","bankShortName":"Raiffeisenbank Moormerland","bankPostcode":"26835","bankLocation":"Holtland"}
 {"code":"28563749","bic":"GENODEF1MML","bankName":"Fehntjer VR Bank","bankShortName":"Fehntjer VRBank Moormerland","bankPostcode":"26802","bankLocation":"Moormerland"}
@@ -881,8 +882,8 @@
 {"code":"30130600","bic":"ISBKDEFXDUS","bankName":"Isbank Fil Düsseldorf","bankShortName":"Isbank Düsseldorf","bankPostcode":"40210","bankLocation":"Düsseldorf"}
 {"code":"30150001","bic":"WELADEDDXXX","bankName":"Helaba Düsseldorf Gf Verrechnung FI-Dus","bankShortName":"Helaba Dus, Gf Ver. FI-Dus","bankPostcode":"40019","bankLocation":"Düsseldorf"}
 {"code":"30150200","bic":"WELADED1KSD","bankName":"Kreissparkasse Düsseldorf","bankShortName":"Kr Spk Düsseldorf","bankPostcode":"40001","bankLocation":"Düsseldorf"}
-{"code":"30160213","bic":"GENODED1DNE","bankName":"Volksbank Düsseldorf Neuss","bankShortName":"VB Düsseldorf Neuss","bankPostcode":"40012","bankLocation":"Düsseldorf"}
-{"code":"30160266","bic":"GENODED1DNE","bankName":"Volksbank Düsseldorf Neuss (Gf GAA)","bankShortName":"VB Düsseldorf Neuss","bankPostcode":"40215","bankLocation":"Düsseldorf"}
+{"code":"30160213","bic":"GENODED1DNE","bankName":"Volksbank Düsseldorf Neuss -alt-","bankShortName":"VB Düsseldorf Neuss -alt-","bankPostcode":"40012","bankLocation":"Düsseldorf"}
+{"code":"30160266","bic":"GENODED1DNE","bankName":"Volksbank Düsseldorf Neuss (Gf GAA) -alt-","bankShortName":"VB Düsseldorf Neuss -alt-","bankPostcode":"40215","bankLocation":"Düsseldorf"}
 {"code":"30220190","bic":"HYVEDEMM414","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"40212","bankLocation":"Düsseldorf"}
 {"code":"30330800","bic":"BIWBDE33303","bankName":"flatexDEGIRO Bank","bankShortName":"FTX Bank, Frankfurt","bankPostcode":"60312","bankLocation":"Frankfurt am Main"}
 {"code":"30351220","bic":"WELADED1HAA","bankName":"Stadt-Sparkasse Haan","bankShortName":"St Spk Haan","bankPostcode":"42781","bankLocation":"Haan"}
@@ -903,7 +904,7 @@
 {"code":"31050000","bic":"MGLSDE33XXX","bankName":"Stadtsparkasse Mönchengladbach","bankShortName":"St Spk Mönchengladbach","bankPostcode":"41003","bankLocation":"Mönchengladbach"}
 {"code":"31060181","bic":"GENODED1GBM","bankName":"Gladbacher Bank von 1922","bankShortName":"Gladbacher Bank von 1922","bankPostcode":"41006","bankLocation":"Mönchengladbach"}
 {"code":"31060517","bic":"GENODED1MRB","bankName":"Volksbank im Rheinland","bankShortName":"Volksbank im Rheinland","bankPostcode":"41241","bankLocation":"Mönchengladbach"}
-{"code":"31062154","bic":"GENODED1KBN","bankName":"Volksbank Brüggen-Nettetal","bankShortName":"Volksbank Brüggen-Nettetal","bankPostcode":"41376","bankLocation":"Brüggen"}
+{"code":"31062154","bic":"GENODED1KBN","bankName":"Volksbank Brüggen-Nettetal -alt-","bankShortName":"VB Brüggen-Nettetal -alt-","bankPostcode":"41376","bankLocation":"Brüggen"}
 {"code":"31062553","bic":"GENODED1NKR","bankName":"Volksbank Schwalmtal","bankShortName":"Volksbank Schwalmtal","bankPostcode":"41372","bankLocation":"Niederkrüchten"}
 {"code":"31070001","bic":"DEUTDEDD310","bankName":"Deutsche Bank","bankShortName":"Deutsche Bank","bankPostcode":"41061","bankLocation":"Mönchengladbach"}
 {"code":"31070024","bic":"DEUTDEDB310","bankName":"Deutsche Bank","bankShortName":"Deutsche Bank","bankPostcode":"41061","bankLocation":"Mönchengladbach"}
@@ -920,7 +921,7 @@
 {"code":"32040024","bic":"COBADEFFXXX","bankName":"Commerzbank","bankShortName":"Commerzbank Krefeld","bankPostcode":"47705","bankLocation":"Krefeld"}
 {"code":"32050000","bic":"SPKRDE33XXX","bankName":"Sparkasse Krefeld","bankShortName":"Sparkasse Krefeld","bankPostcode":"47719","bankLocation":"Krefeld"}
 {"code":"32051996","bic":"WELADED1STR","bankName":"Sparkasse der Stadt Straelen -alt-","bankShortName":"Sparkasse Straelen -alt-","bankPostcode":"47630","bankLocation":"Straelen"}
-{"code":"32060362","bic":"GENODED1HTK","bankName":"Volksbank Krefeld","bankShortName":"Volksbank Krefeld","bankPostcode":"47832","bankLocation":"Krefeld"}
+{"code":"32060362","bic":"GENODED1HTK","bankName":"Volksbank Düsseldorf Krefeld Neuss","bankShortName":"VB Düsseldorf Krefeld Neuss","bankPostcode":"47832","bankLocation":"Krefeld"}
 {"code":"32061384","bic":"GENODED1GDL","bankName":"Volksbank an der Niers","bankShortName":"Volksbank an der Niers","bankPostcode":"47623","bankLocation":"Kevelaer"}
 {"code":"32061414","bic":"GENODED1KMP","bankName":"Volksbank Kempen-Grefrath","bankShortName":"Volksbank Kempen-Grefrath","bankPostcode":"47885","bankLocation":"Kempen"}
 {"code":"32070024","bic":"DEUTDEDB320","bankName":"Deutsche Bank","bankShortName":"Deutsche Bank","bankPostcode":"47707","bankLocation":"Krefeld"}
@@ -1074,7 +1075,7 @@
 {"code":"37069381","bic":"GENODED1IMM","bankName":"VR-Bank Rur-Wurm -alt-","bankShortName":"VR-Bank Rur-Wurm -alt-","bankPostcode":"52511","bankLocation":"Geilenkirchen"}
 {"code":"37069401","bic":"GENODED1JUK","bankName":"Raiffeisenbank Junkersdorf -alt-","bankShortName":"Raiffbk Junkersdorf -alt-","bankPostcode":"50841","bankLocation":"Köln"}
 {"code":"37069405","bic":"GENODED1KAA","bankName":"Raiffeisenbank Kaarst","bankShortName":"Raiffeisenbank Kaarst","bankPostcode":"41564","bankLocation":"Kaarst"}
-{"code":"37069412","bic":"GENODED1HRB","bankName":"Volksbank Heinsberg","bankShortName":"Volksbank Heinsberg","bankPostcode":"52525","bankLocation":"Heinsberg"}
+{"code":"37069412","bic":"GENODED1HRB","bankName":"Volksbank im Westen","bankShortName":"Volksbank im Westen","bankPostcode":"52525","bankLocation":"Heinsberg"}
 {"code":"37069427","bic":"GENODED1DHK","bankName":"Volksbank Dünnwald-Holweide","bankShortName":"Volksbank Dünnwald-Holweide","bankPostcode":"51069","bankLocation":"Köln"}
 {"code":"37069429","bic":"GENODED1KNL","bankName":"Volksbank Köln-Nord -alt-","bankShortName":"Volksbank Köln-Nord -alt-","bankPostcode":"50739","bankLocation":"Köln"}
 {"code":"37069472","bic":"GENODED1ERF","bankName":"Raiffeisenbk Erftstadt -alt-","bankShortName":"Raiffeisenbk Erftstadt-alt-","bankPostcode":"50364","bankLocation":"Erftstadt"}
@@ -1161,7 +1162,7 @@
 {"code":"39020000","bic":"AABSDE31XXX","bankName":"Aachener Bausparkasse","bankShortName":"Aachener Bauspk Aachen","bankPostcode":"52001","bankLocation":"Aachen"}
 {"code":"39040013","bic":"COBADEFFXXX","bankName":"Commerzbank","bankShortName":"Commerzbank Aachen","bankPostcode":"52003","bankLocation":"Aachen"}
 {"code":"39050000","bic":"AACSDE33XXX","bankName":"Sparkasse Aachen","bankShortName":"Sparkasse Aachen","bankPostcode":"52059","bankLocation":"Aachen"}
-{"code":"39060180","bic":"GENODED1AAC","bankName":"Aachener Bank","bankShortName":"Aachener Bank","bankPostcode":"52001","bankLocation":"Aachen"}
+{"code":"39060180","bic":"GENODED1AAC","bankName":"Aachener Bank -alt-","bankShortName":"Aachener Bank -alt-","bankPostcode":"52062","bankLocation":"Aachen"}
 {"code":"39061981","bic":"GENODED1HNB","bankName":"Heinsberger Volksbank -alt-","bankShortName":"Heinsberger Volksbank -alt-","bankPostcode":"52525","bankLocation":"Heinsberg"}
 {"code":"39070020","bic":"DEUTDEDK390","bankName":"Deutsche Bank","bankShortName":"Deutsche Bank","bankPostcode":"52062","bankLocation":"Aachen"}
 {"code":"39070024","bic":"DEUTDEDB390","bankName":"Deutsche Bank","bankShortName":"Deutsche Bank","bankPostcode":"52062","bankLocation":"Aachen"}
@@ -1214,9 +1215,9 @@
 {"code":"40080085","bic":"DRESDEFFI68","bankName":"Commerzbank vormals Dresdner Bank, PCC DCC-ITGK 1","bankShortName":"Commerzbank ITGK1 Münster","bankPostcode":"48084","bankLocation":"Münster"}
 {"code":"40090900","bic":"GENODEF1P15","bankName":"VR Bank Westfalen-Lippe -alt-","bankShortName":"VR Bank Westfalen-Lippe-alt","bankPostcode":"48155","bankLocation":"Münster"}
 {"code":"40150001","bic":"WELADEDDXXX","bankName":"Helaba Düsseldorf Gf Verrechnung FI-Münster","bankShortName":"Helaba Dus, Gf Ver. FI-Mün","bankPostcode":"40019","bankLocation":"Düsseldorf"}
-{"code":"40153768","bic":"WELADED1EMS","bankName":"Verbundsparkasse Emsdetten Ochtrup","bankShortName":"Sparkasse Emsdetten Ochtrup","bankPostcode":"48282","bankLocation":"Emsdetten"}
+{"code":"40153768","bic":"WELADED1EMS","bankName":"Verbundsparkasse Emsdetten Ochtrup -alt-","bankShortName":"Spk Emsdetten Ochtrup -alt-","bankPostcode":"48282","bankLocation":"Emsdetten"}
 {"code":"40154006","bic":"WELADED1GRO","bankName":"Sparkasse Gronau -alt-","bankShortName":"Spk Gronau -alt-","bankPostcode":"48599","bankLocation":"Gronau (Westf.)"}
-{"code":"40154476","bic":"WELADED1LEN","bankName":"Stadtsparkasse Lengerich","bankShortName":"St Spk Lengerich","bankPostcode":"49525","bankLocation":"Lengerich"}
+{"code":"40154476","bic":"WELADED1LEN","bankName":"Stadtsparkasse Lengerich -alt-","bankShortName":"St Spk Lengerich -alt-","bankPostcode":"49525","bankLocation":"Lengerich"}
 {"code":"40154530","bic":"WELADE3WXXX","bankName":"Sparkasse Westmünsterland","bankShortName":"Sparkasse Westmünsterland","bankPostcode":"48683","bankLocation":"Ahaus"}
 {"code":"40154702","bic":"WELADED1STL","bankName":"Stadtsparkasse Stadtlohn -alt-","bankShortName":"St Spk Stadtlohn -alt-","bankPostcode":"48695","bankLocation":"Stadtlohn"}
 {"code":"40160050","bic":"GENODEM1MSC","bankName":"Vereinigte Volksbank Münster -alt-","bankShortName":"Vereinigte VB Münster -alt-","bankPostcode":"48044","bankLocation":"Münster"}
@@ -1231,7 +1232,7 @@
 {"code":"40166439","bic":"GENODEM1LLE","bankName":"Volksbank Lengerich/Lotte -alt-","bankShortName":"VB Lengerich/Lotte -alt-","bankPostcode":"49525","bankLocation":"Lengerich"}
 {"code":"40166800","bic":"GENODEM1BUL","bankName":"Volksbank Buldern -alt-","bankShortName":"Volksbank Buldern -alt-","bankPostcode":"48249","bankLocation":"Dülmen"}
 {"code":"40340030","bic":"COBADEFFXXX","bankName":"Commerzbank","bankShortName":"Commerzbank Rheine Westf","bankPostcode":"48431","bankLocation":"Rheine"}
-{"code":"40350005","bic":"WELADED1RHN","bankName":"Stadtsparkasse Rheine","bankShortName":"St Spk Rheine","bankPostcode":"48410","bankLocation":"Rheine"}
+{"code":"40350005","bic":"WELADED1RHN","bankName":"Stadtsparkasse Rheine -alt-","bankShortName":"St Spk Rheine -alt-","bankPostcode":"48410","bankLocation":"Rheine"}
 {"code":"40351060","bic":"WELADED1STF","bankName":"Kreissparkasse Steinfurt","bankShortName":"Kreissparkasse Steinfurt","bankPostcode":"49477","bankLocation":"Ibbenbüren"}
 {"code":"40351220","bic":"WELADED1IBB","bankName":"Sparkasse Steinfurt -alt-","bankShortName":"Sparkasse Steinfurt -alt-","bankPostcode":"48543","bankLocation":"Steinfurt"}
 {"code":"40361627","bic":"GENODEM1WKP","bankName":"Volksbank Westerkappeln-Saerbeck -alt-","bankShortName":"VB Westerkappeln-Saer.-alt-","bankPostcode":"49492","bankLocation":"Westerkappeln"}
@@ -1526,7 +1527,7 @@
 {"code":"50030000","bic":"PSADDEF1XXX","bankName":"Stellantis Bank Niederlassung Deutschland","bankShortName":"Stellantis Bank Ndl DE","bankPostcode":"63263","bankLocation":"Neu-Isenburg"}
 {"code":"50030010","bic":"BPNDDE52XXX","bankName":"Stellantis Bank Niederlassung Deutschland","bankShortName":"Stellantis Bank Ndl DE","bankPostcode":"63263","bankLocation":"Neu-Isenburg"}
 {"code":"50030500","bic":"PARBDEFFXXX","bankName":"BNP Paribas Niederlassung Deutschland","bankShortName":"BNP Paribas NDL Deutschland","bankPostcode":"60325","bankLocation":"Frankfurt am Main"}
-{"code":"50030600","bic":"DWPBDEFFXXX","bankName":"Deutsche WertpapierService Bank","bankShortName":"dwpbank","bankPostcode":"60487","bankLocation":"Frankfurt am Main"}
+{"code":"50030600","bic":"DWPBDEFFXXX","bankName":"Deutsche WertpapierService Bank","bankShortName":"dwpbank","bankPostcode":"65760","bankLocation":"Eschborn"}
 {"code":"50030700","bic":"ESBKDEFFXXX","bankName":"DenizBank (Wien) Zw Frankfurt","bankShortName":"DenizBank Frankfurt","bankPostcode":"60329","bankLocation":"Frankfurt am Main"}
 {"code":"50031000","bic":"TRODDEF1XXX","bankName":"Triodos Bank Deutschland","bankShortName":"Triodos Bank Deutschland","bankPostcode":"60326","bankLocation":"Frankfurt am Main"}
 {"code":"50031900","bic":"BBVADEFFXXX","bankName":"BANCO BILBAO VIZCAYA ARGENTARIA, Niederlassung Deutschland","bankShortName":"BBVA Frankfurt","bankPostcode":"60311","bankLocation":"Frankfurt am Main"}
@@ -1654,7 +1655,7 @@
 {"code":"50083838","bic":"DRESDEFFMBP","bankName":"Commerzbank vormals Dresdner Bank in Frankfurt MBP","bankShortName":"Commerzbank Ffm MBP","bankPostcode":"60301","bankLocation":"Frankfurt am Main"}
 {"code":"50089400","bic":"DRESDEFFI01","bankName":"Commerzbank vormals Dresdner Bank ITGK","bankShortName":"Commerzbank Ffm ITGK","bankPostcode":"60613","bankLocation":"Frankfurt am Main"}
 {"code":"50090500","bic":"GENODEF1S12","bankName":"Sparda-Bank Hessen","bankShortName":"Sparda-Bank Hessen","bankPostcode":"60327","bankLocation":"Frankfurt am Main"}
-{"code":"50090900","bic":"GENODEF1P06","bankName":"PSD Bank Hessen-Thüringen","bankShortName":"PSD Bank Hessen-Thüringen","bankPostcode":"65760","bankLocation":"Eschborn"}
+{"code":"50090900","bic":"GENODEF1P06","bankName":"PSD Bank Hessen-Thüringen -alt-","bankShortName":"PSD Bank Hessen -alt-","bankPostcode":"65760","bankLocation":"Eschborn"}
 {"code":"50092100","bic":"GENODE51BH2","bankName":"Freikirchen.Bank","bankShortName":"Freikirchen.Bank","bankPostcode":"61282","bankLocation":"Bad Homburg"}
 {"code":"50092200","bic":"GENODE51KEL","bankName":"Volksbank Main-Taunus -alt-","bankShortName":"Volksbank Main-Taunus -alt-","bankPostcode":"65766","bankLocation":"Kelkheim (Taunus)"}
 {"code":"50092900","bic":"GENODE51USI","bankName":"Volksbank Usinger Land Ndl d Frankfurter VB","bankShortName":"Volksbank Usinger Land","bankPostcode":"61250","bankLocation":"Usingen"}
@@ -1700,7 +1701,7 @@
 {"code":"50220900","bic":"HAUKDEFFXXX","bankName":"ABN AMRO Bank, Frankfurt Branch","bankShortName":"ABN AMRO Bank Ffm","bankPostcode":"60329","bankLocation":"Frankfurt am Main"}
 {"code":"50228899","bic":"EFIBDEFFXXX","bankName":"FIB Frankfurt International Bank","bankShortName":"FIB, Frankfurt am Main","bankPostcode":"60329","bankLocation":"Frankfurt am Main"}
 {"code":"50230000","bic":"ABCADEFFXXX","bankName":"Arab Banking Corporation Zweigniederlassung Frankfurt","bankShortName":"ABC ZNL Frankfurt","bankPostcode":"60311","bankLocation":"Frankfurt am Main"}
-{"code":"50230600","bic":"ISBKDEFXXXX","bankName":"Isbank","bankShortName":"Isbank Frankfurt Main","bankPostcode":"60022","bankLocation":"Frankfurt am Main"}
+{"code":"50230600","bic":"ISBKDEFXXXX","bankName":"Isbank Filiale Frankfurt","bankShortName":"Isbank Filiale Frankfurt","bankPostcode":"60022","bankLocation":"Frankfurt am Main"}
 {"code":"50230700","bic":"METZDEFFXXX","bankName":"Metzler, B. - seel Sohn & Co","bankShortName":"Bankhaus Metzler Frankfurt","bankPostcode":"60329","bankLocation":"Frankfurt am Main"}
 {"code":"50230800","bic":"PLFGDE5AXXX","bankName":"Ikano Bank","bankShortName":"Ikano Wiesbaden","bankPostcode":"65205","bankLocation":"Wiesbaden"}
 {"code":"50230888","bic":"PLFGDE5AIKB","bankName":"Ikano Bank","bankShortName":"Ikano Wiesbaden","bankPostcode":"65205","bankLocation":"Wiesbaden"}
@@ -1739,7 +1740,7 @@
 {"code":"50640015","bic":"COBADEFFXXX","bankName":"Commerzbank","bankShortName":"Commerzbank Hanau Main","bankPostcode":"63402","bankLocation":"Hanau"}
 {"code":"50650023","bic":"HELADEF1HAN","bankName":"SPARKASSE HANAU","bankShortName":"SPARKASSE HANAU","bankPostcode":"63411","bankLocation":"Hanau"}
 {"code":"50652124","bic":"HELADEF1SLS","bankName":"Sparkasse Langen-Seligenstadt","bankShortName":"Spk Langen-Seligenstadt","bankPostcode":"63487","bankLocation":"Seligenstadt"}
-{"code":"50661639","bic":"GENODEF1LSR","bankName":"VR Bank Main-Kinzig-Büdingen","bankShortName":"VR Bk Main-Kinzig-Büdingen","bankPostcode":"63654","bankLocation":"Büdingen"}
+{"code":"50661639","bic":"GENODEF1LSR","bankName":"VR RegionalBank","bankShortName":"VR RegionalBank","bankPostcode":"36037","bankLocation":"Fulda"}
 {"code":"50661816","bic":"GENODE51NIH","bankName":"Volksbank Heldenbergen Ndl d Frankfurter VB","bankShortName":"Volksbank Heldenbergen","bankPostcode":"61123","bankLocation":"Nidderau"}
 {"code":"50662299","bic":"GENODEF1BKO","bankName":"Raiffeisenbank Bruchköbel -alt-","bankShortName":"Raiffbk Bruchköbel -alt-","bankPostcode":"63479","bankLocation":"Bruchköbel"}
 {"code":"50662669","bic":"RBMFDEF1XXX","bankName":"Raiffeisenbank Maintal Ndl d Frankfurter VB","bankShortName":"Frankfurter Volksbank","bankPostcode":"63477","bankLocation":"Maintal"}
@@ -1806,7 +1807,7 @@
 {"code":"51080086","bic":"DRESDEFFJ17","bankName":"Commerzbank vormals Dresdner Bank, PCC DCC-ITGK2","bankShortName":"Commerzbank ITGK2 Wiesbdn","bankPostcode":"65004","bankLocation":"Wiesbaden"}
 {"code":"51089410","bic":"DRESDEFFI20","bankName":"Commerzbank vormals Dresdner Bank ITGK","bankShortName":"Commerzbank Wiesbad. ITGK","bankPostcode":"65012","bankLocation":"Wiesbaden"}
 {"code":"51090000","bic":"WIBADE5WXXX","bankName":"Wiesbadener Volksbank","bankShortName":"Wiesbadener Volksbank","bankPostcode":"65050","bankLocation":"Wiesbaden"}
-{"code":"51091500","bic":"GENODE51RGG","bankName":"Rheingauer Volksbank","bankShortName":"Rheingauer Volksbank","bankPostcode":"65359","bankLocation":"Geisenheim"}
+{"code":"51091500","bic":"GENODE51RGG","bankName":"Rheingauer Volksbank -alt-","bankShortName":"Rheingauer Volksbank -alt-","bankPostcode":"65359","bankLocation":"Geisenheim"}
 {"code":"51091501","bic":"GENODE51RGG","bankName":"Rheingauer Volksbank (Gf GAA)","bankShortName":"Rheingauer Voba (Gf GAA)","bankPostcode":"65366","bankLocation":"Geisenheim"}
 {"code":"51140029","bic":"COBADEFFXXX","bankName":"Commerzbank","bankShortName":"Commerzbank Limburg Lahn","bankPostcode":"65549","bankLocation":"Limburg"}
 {"code":"51150018","bic":"HELADEF1LIM","bankName":"Kreissparkasse Limburg","bankShortName":"Kr Spk Limburg","bankPostcode":"65534","bankLocation":"Limburg"}
@@ -1924,7 +1925,7 @@
 {"code":"53040012","bic":"COBADEFFXXX","bankName":"Commerzbank","bankShortName":"Commerzbank Fulda","bankPostcode":"36002","bankLocation":"Fulda"}
 {"code":"53050180","bic":"HELADEF1FDS","bankName":"Sparkasse Fulda","bankShortName":"Sparkasse Fulda","bankPostcode":"36035","bankLocation":"Fulda"}
 {"code":"53051396","bic":"HELADEF1SLU","bankName":"Kreissparkasse Schlüchtern","bankShortName":"Kreissparkasse Schlüchtern","bankPostcode":"36372","bankLocation":"Schlüchtern"}
-{"code":"53060180","bic":"GENODE51FUL","bankName":"VR Bank Fulda","bankShortName":"VR Bank Fulda","bankPostcode":"36037","bankLocation":"Fulda"}
+{"code":"53060180","bic":"GENODE51FUL","bankName":"VR Bank Fulda -alt-","bankShortName":"VR Bank Fulda -alt-","bankPostcode":"36037","bankLocation":"Fulda"}
 {"code":"53061230","bic":"GENODEF1HUE","bankName":"VR-Bank NordRhön","bankShortName":"VR-Bank NordRhön Hünfeld","bankPostcode":"36081","bankLocation":"Hünfeld"}
 {"code":"53061313","bic":"GENODE51SLU","bankName":"VR Bank Schlüchtern-Birstein -alt-","bankShortName":"VR Bk Schlü.-Birstein -alt-","bankPostcode":"36381","bankLocation":"Schlüchtern"}
 {"code":"53062035","bic":"GENODEF1GLU","bankName":"Raiffeisenbank im Fuldaer Land","bankShortName":"RB im Fuldaer LandGrl.","bankPostcode":"36137","bankLocation":"Großenlüder"}
@@ -2075,7 +2076,7 @@
 {"code":"57051001","bic":"MALADE51BMB","bankName":"Kreissparkasse Westerwald -alt-","bankShortName":"Kr Spk Westerwald Montabaur","bankPostcode":"56410","bankLocation":"Montabaur"}
 {"code":"57051870","bic":"MALADE51COC","bankName":"Kreissparkasse Cochem-Zell -alt-","bankShortName":"Kr Spk Cochem-Zell -alt-","bankPostcode":"56812","bankLocation":"Cochem"}
 {"code":"57060000","bic":"GENODEDD570","bankName":"DZ BANK","bankShortName":"DZ BANK Koblenz","bankPostcode":"56016","bankLocation":"Koblenz"}
-{"code":"57062675","bic":"GENODE51NWA","bankName":"Raiffeisenbank","bankShortName":"Raiffbk Niederwallmenach","bankPostcode":"56357","bankLocation":"Niederwallmenach"}
+{"code":"57062675","bic":"GENODE51NWA","bankName":"Raiffeisenbank -alt-","bankShortName":"RB Niederwallmenach -alt-","bankPostcode":"56357","bankLocation":"Niederwallmenach"}
 {"code":"57064221","bic":"GENODED1MKA","bankName":"Volksbank Mülheim-Kärlich -alt-","bankShortName":"Volksbank Mülheim-K. -alt-","bankPostcode":"56218","bankLocation":"Mülheim-Kärlich"}
 {"code":"57069067","bic":"GENODED1LUH","bankName":"Raiffeisenbank Lutzerather Höhe -alt-","bankShortName":"Raiffbk Lutzerather-Höhe","bankPostcode":"56826","bankLocation":"Lutzerath"}
 {"code":"57069081","bic":"GENODED1MOK","bankName":"Raiffeisenbank Moselkrampen -alt-","bankShortName":"Raiffbk Moselkrampen -alt-","bankPostcode":"56814","bankLocation":"Ernst"}
@@ -2095,7 +2096,7 @@
 {"code":"57090010","bic":"GENODE51KOB","bankName":"Volksbank Koblenz Mittelrhein GAA -alt-","bankShortName":"VB Koblenz Mittelrhein-alt-","bankPostcode":"56068","bankLocation":"Koblenz"}
 {"code":"57090900","bic":"GENODEF1P12","bankName":"PSD Bank Koblenz -alt-","bankShortName":"PSD Bank Koblenz -alt-","bankPostcode":"56068","bankLocation":"Koblenz"}
 {"code":"57091000","bic":"GENODE51MON","bankName":"Volksbank Montabaur-Höhr-Grenzhausen -alt-","bankShortName":"VB Mtb.-Höhr-Grenzh. -alt-","bankPostcode":"56404","bankLocation":"Montabaur"}
-{"code":"57092800","bic":"GENODE51DIE","bankName":"Volksbank Rhein-Lahn-Limburg","bankShortName":"VB Rhein-Lahn-Limburg","bankPostcode":"65582","bankLocation":"Diez"}
+{"code":"57092800","bic":"GENODE51DIE","bankName":"Volksbank Rheingau-Lahn-Limburg","bankShortName":"VB Rheingau-Lahn-Limburg","bankPostcode":"65549","bankLocation":"Limburg"}
 {"code":"57263015","bic":"GENODE51ARZ","bankName":"Raiffeisenbank Unterwesterwald -alt-","bankShortName":"Raiffeisenbank Arzbach-alt-","bankPostcode":"56337","bankLocation":"Arzbach"}
 {"code":"57351030","bic":"MALADE51AKI","bankName":"Sparkasse Westerwald-Sieg","bankShortName":"Sparkasse Westerwald-Sieg","bankPostcode":"56470","bankLocation":"Bad Marienberg (Westerwald)"}
 {"code":"57361476","bic":"GENODED1GBS","bankName":"Volksbank Gebhardshain","bankShortName":"Volksbank Gebhardshain","bankPostcode":"57580","bankLocation":"Gebhardshain"}
@@ -2121,7 +2122,7 @@
 {"code":"58560103","bic":"GENODED1TVB","bankName":"Volksbank Trier -alt-","bankShortName":"Volksbank Trier -alt-","bankPostcode":"54292","bankLocation":"Trier"}
 {"code":"58560294","bic":"GENODED1PA3","bankName":"Pax-Bank","bankShortName":"Pax-Bank Trier","bankPostcode":"54220","bankLocation":"Trier"}
 {"code":"58561626","bic":"GENODED1SRB","bankName":"Volksbank Saarburg -alt-","bankShortName":"Volksbank Saarburg -alt-","bankPostcode":"54439","bankLocation":"Saarburg"}
-{"code":"58561771","bic":"GENODED1MLW","bankName":"Raiffeisenbank Mehring-Leiwen","bankShortName":"Raiffbk Mehring-Leiwen","bankPostcode":"54340","bankLocation":"Leiwen"}
+{"code":"58561771","bic":"GENODED1MLW","bankName":"Raiffeisenbank Mehring-Leiwen -alt-","bankShortName":"Raiffbk Mehring-Leiwen-alt-","bankPostcode":"54340","bankLocation":"Leiwen"}
 {"code":"58564788","bic":"GENODED1HWM","bankName":"Volksbank Hochwald-Saarburg -alt-","bankShortName":"VB Hochwald-Saarburg -alt-","bankPostcode":"54439","bankLocation":"Saarburg"}
 {"code":"58570024","bic":"DEUTDEDB585","bankName":"Deutsche Bank","bankShortName":"Deutsche Bank","bankPostcode":"54205","bankLocation":"Trier"}
 {"code":"58570048","bic":"DEUTDE5M585","bankName":"Deutsche Bank","bankShortName":"Deutsche Bank","bankPostcode":"54205","bankLocation":"Trier"}
@@ -2261,7 +2262,7 @@
 {"code":"60069206","bic":"GENODES1AID","bankName":"Raiffeisenbank Aidlingen","bankShortName":"Raiffeisenbank Aidlingen","bankPostcode":"71134","bankLocation":"Aidlingen"}
 {"code":"60069224","bic":"GENODES1GWS","bankName":"Genossenschaftsbank Weil im Schönbuch","bankShortName":"Genossenschaftsbank Weil","bankPostcode":"71093","bankLocation":"Weil im Schönbuch"}
 {"code":"60069239","bic":"GENODES1BPF","bankName":"Bopfinger Bank Sechta-Ries","bankShortName":"Bopfinger Bank Sechta-Ries","bankPostcode":"73441","bankLocation":"Bopfingen"}
-{"code":"60069242","bic":"GENODES1RGR","bankName":"Raiffeisenbank Gruibingen","bankShortName":"Raiffbk Gruibingen","bankPostcode":"73344","bankLocation":"Gruibingen"}
+{"code":"60069242","bic":"GENODES1RGR","bankName":"Raiffeisenbank Stauferland","bankShortName":"Raiffeisenbank Stauferland","bankPostcode":"73113","bankLocation":"Ottenbach"}
 {"code":"60069245","bic":"GENODES1RVG","bankName":"Raiffeisenbank Bühlertal","bankShortName":"Raiffbk Bühlertal","bankPostcode":"74424","bankLocation":"Bühlertann"}
 {"code":"60069251","bic":"GENODES1RDI","bankName":"Raiffeisenbank Donau-Iller -alt-","bankShortName":"Raiffbk Donau-Iller -alt-","bankPostcode":"89155","bankLocation":"Erbach"}
 {"code":"60069302","bic":"GENODES1ERM","bankName":"Raiffeisenbank Erlenmoos -alt-","bankShortName":"Raiffeisenbk Erlenmoos-alt-","bankPostcode":"88416","bankLocation":"Erlenmoos"}
@@ -2278,7 +2279,7 @@
 {"code":"60069419","bic":"GENODES1UHL","bankName":"Uhlbacher Bank -alt-","bankShortName":"Uhlbacher Bank -alt-","bankPostcode":"70310","bankLocation":"Stuttgart"}
 {"code":"60069442","bic":"GENODES1RFS","bankName":"Raiffeisenbank Frankenhardt-Stimpfach","bankShortName":"Raiffbk Frankenh-Stimpfach","bankPostcode":"74597","bankLocation":"Stimpfach"}
 {"code":"60069455","bic":"GENODES1RVS","bankName":"Raiffeisenbank Vordersteinenberg -alt-","bankShortName":"Raiffbk Vordersteinenb.-alt","bankPostcode":"73553","bankLocation":"Alfdorf"}
-{"code":"60069457","bic":"GENODES1OTT","bankName":"Raiffeisenbank Ottenbach","bankShortName":"Raiffbk Ottenbach","bankPostcode":"73113","bankLocation":"Ottenbach"}
+{"code":"60069457","bic":"GENODES1OTT","bankName":"Raiffeisenbank Ottenbach -alt-","bankShortName":"Raiffbk Ottenbach -alt-","bankPostcode":"73113","bankLocation":"Ottenbach"}
 {"code":"60069462","bic":"GENODES1WBB","bankName":"Winterbacher Bank","bankShortName":"Winterbacher Bank","bankPostcode":"73650","bankLocation":"Winterbach"}
 {"code":"60069463","bic":"GENODES1RKH","bankName":"Raiffeisenbank Geislingen-Rosenfeld","bankShortName":"Raiffbk Geislingen-Rosenf","bankPostcode":"72348","bankLocation":"Rosenfeld"}
 {"code":"60069476","bic":"GENODES1DEA","bankName":"Raiffeisenbank Heidenheimer Alb -alt-","bankShortName":"RB Heidenheimer Alb -alt-","bankPostcode":"89547","bankLocation":"Gerstetten"}
@@ -2294,7 +2295,7 @@
 {"code":"60069595","bic":"GENODES1SBB","bankName":"Raiffeisenbank Schrozberg-Rot am See","bankShortName":"Raiffbk Schrozberg-Rot","bankPostcode":"74573","bankLocation":"Schrozberg"}
 {"code":"60069639","bic":"GENODES1RIH","bankName":"Raiffeisenbank Ingersheim -alt-","bankShortName":"Raiffbk Ingersheim -alt-","bankPostcode":"74377","bankLocation":"Ingersheim"}
 {"code":"60069669","bic":"GENODES1EHB","bankName":"Erligheimer Bank -alt-","bankShortName":"Erligheimer Bank -alt-","bankPostcode":"74391","bankLocation":"Erligheim"}
-{"code":"60069673","bic":"GENODES1ABR","bankName":"Abtsgmünder Bank -Raiffeisen-","bankShortName":"Abtsgmünder Bank","bankPostcode":"73453","bankLocation":"Abtsgmünd"}
+{"code":"60069673","bic":"GENODES1ABR","bankName":"Abtsgmünder Bank -Raiffeisen- -alt-","bankShortName":"Abtsgmünder Bank -alt-","bankPostcode":"73453","bankLocation":"Abtsgmünd"}
 {"code":"60069680","bic":"GENODES1BRZ","bankName":"Raiffeisenbank Bretzfeld-Neuenstein -alt-","bankShortName":"Raiffbk Bretzfeld -alt-","bankPostcode":"74626","bankLocation":"Bretzfeld"}
 {"code":"60069685","bic":"GENODES1RWA","bankName":"Raiffeisenbank Wangen","bankShortName":"Raiffeisenbank Wangen","bankPostcode":"73117","bankLocation":"Wangen"}
 {"code":"60069705","bic":"GENODES1SLA","bankName":"Raiffeisenbank Schlat -alt-","bankShortName":"Raiffeisenbank Schlat -alt-","bankPostcode":"73114","bankLocation":"Schlat"}
@@ -2405,7 +2406,7 @@
 {"code":"61281007","bic":"DRESDEFF612","bankName":"Commerzbank vormals Dresdner Bank","bankShortName":"Commerzbank Kirchheim","bankPostcode":"73230","bankLocation":"Kirchheim unter Teck"}
 {"code":"61290120","bic":"GENODES1NUE","bankName":"Volksbank Mittlerer Neckar","bankShortName":"Volksbank Mittlerer Neckar","bankPostcode":"73728","bankLocation":"Esslingen am Neckar"}
 {"code":"61340079","bic":"COBADEFFXXX","bankName":"Commerzbank","bankShortName":"Commerzbank Schwäb Gmünd","bankPostcode":"73502","bankLocation":"Schwäbisch Gmünd"}
-{"code":"61361722","bic":"GENODES1HEU","bankName":"Raiffeisenbank Rosenstein","bankShortName":"Raiffeisenbank Rosenstein","bankPostcode":"73540","bankLocation":"Heubach"}
+{"code":"61361722","bic":"GENODES1HEU","bankName":"VR-Bank Rosenstein Abtsgmünd","bankShortName":"VR-Bank RA, Heubach","bankPostcode":"73540","bankLocation":"Heubach"}
 {"code":"61361975","bic":"GENODES1RML","bankName":"Raiffeisenbank Mutlangen -alt-","bankShortName":"Raiffbk Mutlangen -alt-","bankPostcode":"73557","bankLocation":"Mutlangen"}
 {"code":"61370024","bic":"DEUTDEDB613","bankName":"Deutsche Bank","bankShortName":"Deutsche Bank","bankPostcode":"73502","bankLocation":"Schwäbisch Gmünd"}
 {"code":"61370086","bic":"DEUTDESS613","bankName":"Deutsche Bank","bankShortName":"Deutsche Bank","bankPostcode":"73502","bankLocation":"Schwäbisch Gmünd"}
@@ -2717,7 +2718,6 @@
 {"code":"69280035","bic":"DRESDEFF692","bankName":"Commerzbank vormals Dresdner Bank","bankShortName":"Commerzbank Singen","bankPostcode":"78202","bankLocation":"Singen (Hohentwiel)"}
 {"code":"69290000","bic":"GENODE61SIN","bankName":"Volksbank Hegau -alt-","bankShortName":"Volksbank Hegau -alt-","bankPostcode":"78224","bankLocation":"Singen (Hohentwiel)"}
 {"code":"69291000","bic":"GENODE61RAD","bankName":"Volksbank -alt-","bankShortName":"Volksbank Konstanz -alt-","bankPostcode":"78462","bankLocation":"Konstanz"}
-{"code":"69291099","bic":"GENODE61RAD","bankName":"Volksbank Gf GA","bankShortName":"Volksbank Konstanz Gf GA","bankPostcode":"78462","bankLocation":"Konstanz"}
 {"code":"69362032","bic":"GENODE61MES","bankName":"Volksbank Meßkirch -alt-","bankShortName":"Volksbank Meßkirch -alt-","bankPostcode":"88601","bankLocation":"Meßkirch"}
 {"code":"69400000","bic":"MARKDEF1694","bankName":"Bundesbank","bankShortName":"BBk Villingen-Schwenningen","bankPostcode":"78006","bankLocation":"Villingen-Schwenningen"}
 {"code":"69440007","bic":"COBADEFFXXX","bankName":"Commerzbank Villingen u Schwenningen","bankShortName":"Commerzbank Villingen-Schw","bankPostcode":"78002","bankLocation":"Villingen-Schwenningen"}
@@ -2745,7 +2745,7 @@
 {"code":"70012700","bic":"DEPDDEMMXXX","bankName":"VZ VermögensZentrum Bank","bankShortName":"VZDB DE München","bankPostcode":"80333","bankLocation":"München"}
 {"code":"70012900","bic":"FXBBDEM2XXX","bankName":"IBAN FIRST, Zweigniederlassung München","bankShortName":"IBAN FIRST, München","bankPostcode":"80339","bankLocation":"München"}
 {"code":"70013000","bic":"EBSGDEMXXXX","bankName":"FNZ Bank","bankShortName":"FNZ Bank","bankPostcode":"85609","bankLocation":"Aschheim"}
-{"code":"70013010","bic":"EFSGDEM1XXX","bankName":"FNZ Bank","bankShortName":"FNZ Bank","bankPostcode":"85609","bankLocation":"Aschheim"}
+{"code":"70013010","bic":"EFSGDEM1XXX","bankName":"FNZ Bank","bankShortName":"FNZ Bank","bankPostcode":"81671","bankLocation":"München"}
 {"code":"70013300","bic":"RZSTDEM2XXX","bankName":"Raiffeisen-Landesbank Steiermark, Niederlassung München","bankShortName":"RLB Steiermark, München","bankPostcode":"80331","bankLocation":"München"}
 {"code":"70013400","bic":"CSHHDE71XXX","bankName":"IC Cash Services","bankShortName":"IC Cash, Taufkirchen","bankPostcode":"82024","bankLocation":"Taufkirchen"}
 {"code":"70013500","bic":"HERZDEM1XXX","bankName":"Bankhaus Herzogpark","bankShortName":"Bankhaus Herzogpark München","bankPostcode":"81679","bankLocation":"München"}
@@ -2840,7 +2840,7 @@
 {"code":"70169450","bic":"GENODEF1ASG","bankName":"Raiffeisen-Volksbank Ebersberg","bankShortName":"Raiff-VB Ebersberg","bankPostcode":"85567","bankLocation":"Grafing b. München"}
 {"code":"70169459","bic":"GENODEF1MTW","bankName":"Raiffeisenbank","bankShortName":"Raiffeisenbank Mittenwald","bankPostcode":"82481","bankLocation":"Mittenwald"}
 {"code":"70169460","bic":"GENODEF1MOO","bankName":"Raiffeisenbank Westkreis Fürstenfeldbruck","bankShortName":"Raiffbk Westkreis","bankPostcode":"82272","bankLocation":"Moorenweis"}
-{"code":"70169464","bic":"GENODEF1M07","bankName":"Genossenschaftsbank München","bankShortName":"Genossenschaftsbank","bankPostcode":"81218","bankLocation":"München"}
+{"code":"70169464","bic":"GENODEF1M07","bankName":"Genossenschaftsbank München","bankShortName":"Genossenschaftsbank","bankPostcode":"81245","bankLocation":"München"}
 {"code":"70169465","bic":"GENODEF1M08","bankName":"Raiffeisenbank München-Nord","bankShortName":"Raiffbk München-Nord","bankPostcode":"85704","bankLocation":"Unterschleißheim"}
 {"code":"70169466","bic":"GENODEF1M03","bankName":"Raiffeisenbank München-Süd","bankShortName":"Raiffeisenbank München-Süd","bankPostcode":"81457","bankLocation":"München"}
 {"code":"70169470","bic":"GENODEF1GAA","bankName":"Raiffeisenbank München-Süd Gf GA","bankShortName":"Raiffeisenbank München-Süd","bankPostcode":"81476","bankLocation":"München"}
@@ -2848,7 +2848,7 @@
 {"code":"70169476","bic":"GENODEF1NBK","bankName":"Raiffeisenbank -alt-","bankShortName":"Raiffbk -alt-","bankPostcode":"84494","bankLocation":"Niederbergkirchen"}
 {"code":"70169509","bic":"GENODEF1PEI","bankName":"Raiffeisenbank Pfaffenwinkel","bankShortName":"Raiffbk Pfaffenwinkel","bankPostcode":"86971","bankLocation":"Peiting"}
 {"code":"70169521","bic":"GENODEF1RIG","bankName":"Raiffeisenbank Raisting -alt-","bankShortName":"Raiffbk Raisting -alt-","bankPostcode":"82399","bankLocation":"Raisting"}
-{"code":"70169524","bic":"GENODEF1RME","bankName":"Bankhaus RSA","bankShortName":"Bankhaus RSA","bankPostcode":"83562","bankLocation":"Rechtmehring"}
+{"code":"70169524","bic":"GENODEF1RME","bankName":"Bankhaus RSA -alt-","bankShortName":"Bankhaus RSA -alt-","bankPostcode":"83562","bankLocation":"Rechtmehring"}
 {"code":"70169530","bic":"GENODEF1RWZ","bankName":"Raiffeisenbank Neumarkt-St. Veit - Reischach","bankShortName":"Raiffbk Neumarkt-Reischach","bankPostcode":"84571","bankLocation":"Reischach"}
 {"code":"70169538","bic":"GENODEF1SWO","bankName":"Raiffeisenbank St. Wolfgang-Schwindkirchen -alt-","bankShortName":"RB St Wolfgang-Schwind-alt-","bankPostcode":"84425","bankLocation":"Sankt Wolfgang"}
 {"code":"70169541","bic":"GENODEF1THG","bankName":"Raiffeisenbank Lech-Ammersee -alt-","bankShortName":"Raiffbk Lech-Ammersee -alt-","bankPostcode":"86946","bankLocation":"Vilgertshofen"}
@@ -2874,7 +2874,7 @@
 {"code":"70220200","bic":"BHFBDEFF700","bankName":"ODDO BHF","bankShortName":"ODDO BHF München","bankPostcode":"80333","bankLocation":"München"}
 {"code":"70220300","bic":"BMWBDEMUXXX","bankName":"BMW Bank","bankShortName":"BMW Bank München","bankPostcode":"80788","bankLocation":"München"}
 {"code":"70220900","bic":"DRESDEFFBFC","bankName":"Wüstenrot Bausparkasse","bankShortName":"Wüstenrot Bausparkasse","bankPostcode":"80615","bankLocation":"München"}
-{"code":"70230600","bic":"ISBKDEFXMUN","bankName":"Isbank Fil München","bankShortName":"Isbank München","bankPostcode":"80336","bankLocation":"München"}
+{"code":"70230600","bic":"ISBKDEFXMUN","bankName":"Isbank Filiale München","bankShortName":"Isbank Filiale München","bankPostcode":"80336","bankLocation":"München"}
 {"code":"70250150","bic":"BYLADEM1KMS","bankName":"Kreissparkasse München Starnberg Ebersberg","bankShortName":"Kr Spk München Starnbg Ebbg","bankPostcode":"80279","bankLocation":"München"}
 {"code":"70320090","bic":"HYVEDEMM654","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"82452","bankLocation":"Garmisch-Partenkirchen"}
 {"code":"70321194","bic":"HYVEDEMM466","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"82351","bankLocation":"Weilheim i. OB"}
@@ -2990,11 +2990,11 @@
 {"code":"72220074","bic":"HYVEDEMM255","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"86609","bankLocation":"Donauwörth"}
 {"code":"72223182","bic":"HYVEDEMM263","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"86715","bankLocation":"Nördlingen"}
 {"code":"72250000","bic":"BYLADEM1NLG","bankName":"Sparkasse Nördlingen -alt-","bankShortName":"Sparkasse Nördlingen -alt-","bankPostcode":"86715","bankLocation":"Nördlingen"}
-{"code":"72250160","bic":"BYLADEM1DON","bankName":"Sparkasse Donauwörth -alt-","bankShortName":"Sparkasse Donauwörth -alt-","bankPostcode":"86604","bankLocation":"Donauwörth"}
+{"code":"72250160","bic":"BYLADEM1DON","bankName":"Sparkasse Donauwörth -alt-","bankShortName":"Sparkasse Donauwörth -alt-","bankPostcode":"86609","bankLocation":"Donauwörth"}
 {"code":"72251520","bic":"BYLADEM1DLG","bankName":"Sparkasse Nordschwaben","bankShortName":"Sparkasse Nordschwaben","bankPostcode":"89407","bankLocation":"Dillingen a.d.Donau"}
 {"code":"72261754","bic":"GENODEF1RLH","bankName":"Raiffeisenbank Rain am Lech -alt-","bankShortName":"Raiffeisenbank Rain -alt-","bankPostcode":"86641","bankLocation":"Rain"}
 {"code":"72262401","bic":"GENODEF1DLG","bankName":"Raiffeisen-Volksbank Dillingen -alt-","bankShortName":"Raiff-VB Dillingen -alt-","bankPostcode":"89407","bankLocation":"Dillingen a.d.Donau"}
-{"code":"72290100","bic":"GENODEF1DON","bankName":"Raiffeisen-Volksbank Donauwörth","bankShortName":"Raiff-VB Donauwörth","bankPostcode":"86604","bankLocation":"Donauwörth"}
+{"code":"72290100","bic":"GENODEF1DON","bankName":"Raiffeisen-Volksbank Donauwörth","bankShortName":"Raiff-VB Donauwörth","bankPostcode":"86609","bankLocation":"Donauwörth"}
 {"code":"73050000","bic":"BYLADEM1NUL","bankName":"Sparkasse Neu-Ulm-Illertissen","bankShortName":"Spk Neu-Ulm Illertissen","bankPostcode":"89231","bankLocation":"Neu-Ulm"}
 {"code":"73061191","bic":"GENODEF1NU1","bankName":"VR-Bank Neu-Ulm","bankShortName":"VR-Bank Neu-Ulm","bankPostcode":"89231","bankLocation":"Neu-Ulm"}
 {"code":"73120075","bic":"HYVEDEMM436","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"87681","bankLocation":"Memmingen"}
@@ -3044,10 +3044,9 @@
 {"code":"74061564","bic":"GENODEF1NUI","bankName":"Raiffeisenbank Unteres Inntal","bankShortName":"Raiffbk Unteres Inntal","bankPostcode":"94152","bankLocation":"Neuhaus a.Inn"}
 {"code":"74061670","bic":"GENODEF1ORT","bankName":"Raiffeisenbank Ortenburg-Kirchberg","bankShortName":"Raiffbk Ortenburg-Kirchberg","bankPostcode":"94496","bankLocation":"Ortenburg"}
 {"code":"74061813","bic":"GENODEF1PFK","bankName":"VR-Bank Rottal-Inn","bankShortName":"VR-Bank Rottal-Inn","bankPostcode":"84347","bankLocation":"Pfarrkirchen"}
-{"code":"74061814","bic":"GENODEF1PFK","bankName":"VR-Bank Rottal-Inn Gf GAA","bankShortName":"VR Rottal-Inn Gf GAA","bankPostcode":"84347","bankLocation":"Pfarrkirchen"}
 {"code":"74062490","bic":"GENODEF1VIR","bankName":"VR-Bank Vilshofen-Pocking","bankShortName":"VR Vilshofen-Pocking","bankPostcode":"94060","bankLocation":"Pocking"}
 {"code":"74062786","bic":"GENODEF1TIE","bankName":"Raiffeisenbank i Lkr Passau-Nord","bankShortName":"Raiffbk i Lkr Passau-Nord","bankPostcode":"94113","bankLocation":"Tiefenbach"}
-{"code":"74064593","bic":"GENODEF1WSD","bankName":"Raiffeisenbank","bankShortName":"Raiffeisenbank Wegscheid","bankPostcode":"94108","bankLocation":"Wegscheid"}
+{"code":"74064593","bic":"GENODEF1WSD","bankName":"Raiffeisenbank","bankShortName":"Raiffeisenbank Wegscheid","bankPostcode":"94110","bankLocation":"Wegscheid"}
 {"code":"74065782","bic":"GENODEF1SZT","bankName":"Raiffeisenbank Salzweg-Thyrnau -alt-","bankShortName":"Raiffbk Salzweg-Thyrnau-alt","bankPostcode":"94119","bankLocation":"Salzweg"}
 {"code":"74066749","bic":"GENODEF1HZN","bankName":"Raiffeisenbank Südl. Bayerischer Wald -alt-","bankShortName":"RB Südl Bayer Wald -alt-","bankPostcode":"94051","bankLocation":"Hauzenberg"}
 {"code":"74069744","bic":"GENODEF1GRT","bankName":"Raiffeisenbank","bankShortName":"Raiffeisenbank Grainet","bankPostcode":"94143","bankLocation":"Grainet"}
@@ -3092,9 +3091,9 @@
 {"code":"74369662","bic":"GENODEF1EBV","bankName":"Raiffeisenbank Buch-Eching","bankShortName":"Raiffbk Buch-Eching","bankPostcode":"84174","bankLocation":"Eching"}
 {"code":"74369704","bic":"GENODEF1MKO","bankName":"Raiffeisenbank Mengkofen-Loiching -alt-","bankShortName":"Raiffbk Mengk.-Loiching-alt","bankPostcode":"84152","bankLocation":"Mengkofen"}
 {"code":"74380007","bic":"DRESDEFF743","bankName":"Commerzbank vormals Dresdner Bank","bankShortName":"Commerzbank Landshut","bankPostcode":"84008","bankLocation":"Landshut"}
-{"code":"74390000","bic":"GENODEF1LH1","bankName":"VR-Bank Landshut","bankShortName":"VR-Bank Landshut","bankPostcode":"84037","bankLocation":"Landshut"}
+{"code":"74390000","bic":"GENODEF1LH1","bankName":"VR-Bank Landshut -alt-","bankShortName":"VR-Bank Landshut -alt-","bankPostcode":"84037","bankLocation":"Landshut"}
 {"code":"74391400","bic":"GENODEF1EGR","bankName":"VR-Bank Rottal-Inn","bankShortName":"VR-Bank Rottal-Inn","bankPostcode":"84301","bankLocation":"Eggenfelden"}
-{"code":"74392300","bic":"GENODEF1VBV","bankName":"VR-Bank Isar-Vils","bankShortName":"VR-Bk Isar-Vils Vilsbiburg","bankPostcode":"84131","bankLocation":"Vilsbiburg"}
+{"code":"74392300","bic":"GENODEF1VBV","bankName":"VR-Bank Landshut-Isar-Vils","bankShortName":"VR-Bk Landeshut-Isar-Vils","bankPostcode":"84032","bankLocation":"Landshut"}
 {"code":"75000000","bic":"MARKDEF1750","bankName":"Bundesbank","bankShortName":"BBk Regensburg","bankPostcode":"93006","bankLocation":"Regensburg"}
 {"code":"75020073","bic":"HYVEDEMM447","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"93002","bankLocation":"Regensburg"}
 {"code":"75021174","bic":"HYVEDEMM804","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"92402","bankLocation":"Schwandorf"}
@@ -3133,8 +3132,8 @@
 {"code":"75290000","bic":"GENODEF1AMV","bankName":"VR Bank Amberg-Sulzbach","bankShortName":"VR Bank Amberg-Sulzbach","bankPostcode":"92237","bankLocation":"Sulzbach-Rosenberg"}
 {"code":"75320075","bic":"HYVEDEMM454","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"92612","bankLocation":"Weiden i.d.OPf."}
 {"code":"75340090","bic":"COBADEFFXXX","bankName":"Commerzbank","bankShortName":"Commerzbank Weiden Oberpf","bankPostcode":"92637","bankLocation":"Weiden i.d.OPf."}
-{"code":"75350000","bic":"BYLADEM1WEN","bankName":"Sparkasse Oberpfalz Nord","bankShortName":"Spk Oberpfalz Nord","bankPostcode":"92615","bankLocation":"Weiden i.d.OPf."}
-{"code":"75351960","bic":"BYLADEM1ESB","bankName":"Vereinigte Sparkassen Eschenbach i d Opf","bankShortName":"Ver Spk Eschenbach","bankPostcode":"92660","bankLocation":"Neustadt a.d.Waldnaab"}
+{"code":"75350000","bic":"BYLADEM1WEN","bankName":"Sparkasse Nördliche Oberpfalz","bankShortName":"Spk Nördliche Oberpfalz","bankPostcode":"92637","bankLocation":"Weiden i.d.OPf."}
+{"code":"75351960","bic":"BYLADEM1ESB","bankName":"Vereinigte Sparkassen Eschenbach i d Opf -alt-","bankShortName":"Ver Spk Eschenbach -alt-","bankPostcode":"92660","bankLocation":"Neustadt a.d.Waldnaab"}
 {"code":"75360011","bic":"GENODEF1WEO","bankName":"Raiffeisenbank Weiden -alt-","bankShortName":"Raiffeisenbank Weiden -alt-","bankPostcode":"92637","bankLocation":"Weiden i.d.OPf."}
 {"code":"75362039","bic":"GENODEF1FLS","bankName":"Raiffeisenbank Floß","bankShortName":"Raiffeisenbank Floß","bankPostcode":"92685","bankLocation":"Floß"}
 {"code":"75363189","bic":"GENODEF1NEW","bankName":"Raiffeisenbank Neustadt-Vohenstrauß -alt-","bankShortName":"RB Neustadt-Vohenstr -alt-","bankPostcode":"92648","bankLocation":"Vohenstrauß"}
@@ -3145,7 +3144,7 @@
 {"code":"76020099","bic":"HYVEDEMMCAR","bankName":"UniCredit Bank - HypoVereinsbank Prepaid Card","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"90327","bankLocation":"Nürnberg"}
 {"code":"76026000","bic":"NORSDE71XXX","bankName":"norisbank","bankShortName":"norisbank Berlin","bankPostcode":"10625","bankLocation":"Berlin"}
 {"code":"76030080","bic":"CSDBDE71XXX","bankName":"BNP Paribas Niederlassung Deutschland","bankShortName":"BNP Paribas Deutschland","bankPostcode":"90402","bankLocation":"Nürnberg"}
-{"code":"76030600","bic":"ISBKDEFXNUR","bankName":"Isbank Fil Nürnberg","bankShortName":"Isbank Nürnberg","bankPostcode":"90429","bankLocation":"Nürnberg"}
+{"code":"76030600","bic":"ISBKDEFXNUR","bankName":"Isbank Filiale Nürnberg","bankShortName":"Isbank Filiale Nürnberg","bankPostcode":"90429","bankLocation":"Nürnberg"}
 {"code":"76030800","bic":"BIWBDE33760","bankName":"flatexDEGIRO Bank","bankShortName":"flatex Bank, Frankfurt","bankPostcode":"60312","bankLocation":"Frankfurt am Main"}
 {"code":"76032000","bic":"TEAMDE71XXX","bankName":"TeamBank Nürnberg","bankShortName":"TeamBank Nürnberg","bankPostcode":"90471","bankLocation":"Nürnberg"}
 {"code":"76032001","bic":"TEAMDE71TAT","bankName":"TeamBank Nürnberg GF Austria","bankShortName":"TeamBank Nürnberg GF -AT-","bankPostcode":"90471","bankLocation":"Nürnberg"}
@@ -3159,11 +3158,11 @@
 {"code":"76052080","bic":"BYLADEM1NMA","bankName":"Sparkasse Neumarkt i d OPf-Parsberg","bankShortName":"Spk Neumarkt i d OPf-Parsbg","bankPostcode":"92303","bankLocation":"Neumarkt i.d.OPf."}
 {"code":"76060000","bic":"GENODEFF760","bankName":"DZ BANK","bankShortName":"DZ BANK","bankPostcode":"90002","bankLocation":"Nürnberg"}
 {"code":"76060618","bic":"GENODEF1N02","bankName":"Volksbank Raiffeisenbank -alt-","bankShortName":"VR Bank Nürnberg -alt-","bankPostcode":"90019","bankLocation":"Nürnberg"}
-{"code":"76061025","bic":"GENODEF1LAU","bankName":"Raiffeisen Spar+Kreditbank Lauf a d Pegnitz","bankShortName":"Raiffbk Spar+Kreditbk Lauf","bankPostcode":"91207","bankLocation":"Lauf a.d.Pegnitz"}
+{"code":"76061025","bic":"GENODEF1LAU","bankName":"Raiffeisen Spar+Kreditbank Lauf a d Pegnitz -alt-","bankShortName":"Raiff.Spar+Kreditbank -alt-","bankPostcode":"91207","bankLocation":"Lauf a.d.Pegnitz"}
 {"code":"76061482","bic":"GENODEF1HSB","bankName":"Raiffeisenbank im Nürnberger Land","bankShortName":"Raiffbk im Nürnberger Land","bankPostcode":"90537","bankLocation":"Feucht"}
 {"code":"76069369","bic":"GENODEF1AUO","bankName":"Raiffeisenbank Auerbach-Freihung","bankShortName":"Raiffbk Auerbach-Freihung","bankPostcode":"91275","bankLocation":"Auerbach i.d.OPf."}
 {"code":"76069372","bic":"GENODEF1WDS","bankName":"Raiffeisenbank Bad Windsheim","bankShortName":"Raiffbk Bad Windsheim","bankPostcode":"91438","bankLocation":"Bad Windsheim"}
-{"code":"76069378","bic":"GENODEF1BEH","bankName":"Raiffeisenbank","bankShortName":"Raiffeisenbank Bechhofen","bankPostcode":"91572","bankLocation":"Bechhofen"}
+{"code":"76069378","bic":"GENODEF1BEH","bankName":"Raiffeisenbank Bechhofen","bankShortName":"Raiffeisenbank Bechhofen","bankPostcode":"91572","bankLocation":"Bechhofen"}
 {"code":"76069404","bic":"GENODEF1DSB","bankName":"Raiffeisenbank Uehlfeld-Dachsbach","bankShortName":"Raiffbk Uehlfeld-Dachsbach","bankPostcode":"91462","bankLocation":"Dachsbach"}
 {"code":"76069409","bic":"GENODEF1DIH","bankName":"Raiffeisenbank Dietenhofen -alt-","bankShortName":"Raiffbk Dietenhofen -alt-","bankPostcode":"90597","bankLocation":"Dietenhofen"}
 {"code":"76069410","bic":"GENODEF1DIM","bankName":"Raiffeisenbank Dietersheim und Umgebung","bankShortName":"Raiffeisenbank Dietersheim","bankPostcode":"91463","bankLocation":"Dietersheim"}
@@ -3300,7 +3299,7 @@
 {"code":"79353090","bic":"BYLADEM1NES","bankName":"Sparkasse Bad Neustadt a d Saale","bankShortName":"Spk Bad Neustadt a d Saale","bankPostcode":"97615","bankLocation":"Bad Neustadt a.d.Saale"}
 {"code":"79362081","bic":"GENODEF1GZH","bankName":"VR-MainBank","bankShortName":"VR-MainBank","bankPostcode":"97447","bankLocation":"Gerolzhofen"}
 {"code":"79363016","bic":"GENODEF1NDT","bankName":"Volksbank Raiffeisenbank Rhön-Grabfeld -alt-","bankShortName":"VR-Bank Rhön-Grabfeld -alt-","bankPostcode":"97607","bankLocation":"Bad Neustadt a.d.Saale"}
-{"code":"79363151","bic":"GENODEF1HAS","bankName":"Raiffeisen-Volksbank Haßberge","bankShortName":"Raiff-VB Haßberge","bankPostcode":"97437","bankLocation":"Haßfurt"}
+{"code":"79363151","bic":"GENODEF1HAS","bankName":"Raiffeisen-Volksbank Haßberge -alt-","bankShortName":"Raiff-VB Haßberge -alt-","bankPostcode":"97437","bankLocation":"Haßfurt"}
 {"code":"79364069","bic":"GENODEF1FWH","bankName":"Raiffeisenbank Frankenwinheim und Umgebung -alt-","bankShortName":"Raiffbk Frankenwinheim-alt-","bankPostcode":"97447","bankLocation":"Frankenwinheim"}
 {"code":"79380051","bic":"DRESDEFF793","bankName":"Commerzbank vormals Dresdner Bank","bankShortName":"Commerzbank Schweinfurt","bankPostcode":"97408","bankLocation":"Schweinfurt"}
 {"code":"79520070","bic":"HYVEDEMM407","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"63701","bankLocation":"Aschaffenburg"}
@@ -3482,16 +3481,16 @@
 {"code":"87000000","bic":"MARKDEF1870","bankName":"Bundesbank","bankShortName":"BBk Chemnitz","bankPostcode":"09071","bankLocation":"Chemnitz"}
 {"code":"87020086","bic":"HYVEDEMM497","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"09005","bankLocation":"Chemnitz"}
 {"code":"87020087","bic":"HYVEDEMM481","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"08523","bankLocation":"Plauen"}
-{"code":"87020088","bic":"HYVEDEMM441","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"08002","bankLocation":"Zwickau"}
+{"code":"87020088","bic":"HYVEDEMM441","bankName":"UniCredit Bank - HypoVereinsbank","bankShortName":"UniCredit Bank-HypoVereinbk","bankPostcode":"08056","bankLocation":"Zwickau"}
 {"code":"87040000","bic":"COBADEFFXXX","bankName":"Commerzbank","bankShortName":"Commerzbank Chemnitz","bankPostcode":"09004","bankLocation":"Chemnitz"}
 {"code":"87050000","bic":"CHEKDE81XXX","bankName":"Sparkasse Chemnitz","bankShortName":"Sparkasse Chemnitz","bankPostcode":"09009","bankLocation":"Chemnitz"}
 {"code":"87051000","bic":"WELADED1MTW","bankName":"Sparkasse Mittelsachsen -alt-","bankShortName":"Spk Mittelsachsen -alt-","bankPostcode":"09642","bankLocation":"Mittweida"}
 {"code":"87052000","bic":"WELADED1FGX","bankName":"Sparkasse Mittelsachsen","bankShortName":"Spk Mittelsachsen","bankPostcode":"09583","bankLocation":"Freiberg"}
 {"code":"87054000","bic":"WELADED1STB","bankName":"Erzgebirgssparkasse","bankShortName":"Erzgebirgssparkasse","bankPostcode":"09456","bankLocation":"Annaberg-Buchholz"}
-{"code":"87055000","bic":"WELADED1ZWI","bankName":"Sparkasse Zwickau","bankShortName":"Sparkasse Zwickau","bankPostcode":"08009","bankLocation":"Zwickau"}
+{"code":"87055000","bic":"WELADED1ZWI","bankName":"Sparkasse Zwickau","bankShortName":"Sparkasse Zwickau","bankPostcode":"08056","bankLocation":"Zwickau"}
 {"code":"87058000","bic":"WELADED1PLX","bankName":"Sparkasse Vogtland","bankShortName":"Sparkasse Vogtland","bankPostcode":"08506","bankLocation":"Plauen"}
 {"code":"87069075","bic":"GENODEF1MBG","bankName":"Volksbank Mittleres Erzgebirge","bankShortName":"VB Mittl Erzgebirge","bankPostcode":"09526","bankLocation":"Olbernhau"}
-{"code":"87069077","bic":"GENODEF1BST","bankName":"Vereinigte Raiffeisenbank Burgstädt","bankShortName":"Ver Raiffbk Burgstädt","bankPostcode":"09217","bankLocation":"Burgstädt"}
+{"code":"87069077","bic":"GENODEF1BST","bankName":"Vereinigte Raiffeisenbank Burgstädt -alt-","bankShortName":"Ver Raiffbk Burgstädt -alt-","bankPostcode":"09217","bankLocation":"Burgstädt"}
 {"code":"87070000","bic":"DEUTDE8CXXX","bankName":"Deutsche Bank","bankShortName":"Deutsche Bank","bankPostcode":"09003","bankLocation":"Chemnitz"}
 {"code":"87070024","bic":"DEUTDEDBCHE","bankName":"Deutsche Bank","bankShortName":"Deutsche Bank","bankPostcode":"09003","bankLocation":"Chemnitz"}
 {"code":"87070406","bic":"DEUTDE8CP36","bankName":"Postbank/DSL Ndl der Deutsche Bank","bankShortName":"Postbank Ndl Deutsche Bank","bankPostcode":"09111","bankLocation":"Chemnitz"}
