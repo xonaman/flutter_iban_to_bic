@@ -1,3 +1,10 @@
+## 3.0.1
+
+* Refresh the bundled German bank codes from Deutsche Bundesbank for
+  7 December 2026 through 7 March 2027.
+* Update the BIC for BAWAG Germany (bank code `20130600`) from
+  `BARCDEHAXXX` to `SWBSDEHAXXX`. Add one bank code and remove two.
+
 ## 3.0.0
 
 Version 2.3.0 was never published; its changes are included below.
