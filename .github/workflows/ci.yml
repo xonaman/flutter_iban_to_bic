@@ -81,6 +81,24 @@ jobs:
       - name: Check out code
         uses: actions/checkout@v6
 
+      # Check the committed lockfile before pub get can silently rewrite it.
+      # yq v4 is preinstalled on GitHub-hosted Ubuntu runners.
+      - name: Verify example lockfile package version
+        run: |
+          if ! expected_version=$(yq -er '.version' pubspec.yaml); then
+            echo "::error file=pubspec.yaml::Could not read the package version."
+            exit 1
+          fi
+          if ! locked_version=$(yq -er '.packages.iban_to_bic | select(.source == "path") | .version' example/pubspec.lock); then
+            echo "::error file=example/pubspec.lock::Missing iban_to_bic path dependency or version."
+            exit 1
+          fi
+          if [ -z "$expected_version" ] || [ "$expected_version" != "$locked_version" ]; then
+            echo "::error file=example/pubspec.lock::Expected iban_to_bic $expected_version, found $locked_version. Run flutter pub get in example/ and commit the updated lockfile."
+            exit 1
+          fi
+          echo "Example lockfile matches package version: $expected_version"
+
       - name: Set up Flutter (stable)
         uses: subosito/flutter-action@v2
         with:
