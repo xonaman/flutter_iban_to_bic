@@ -18,14 +18,14 @@ jobs:
 
     steps:
       - name: Check out code
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
       # setup-dart wires the GitHub OIDC token into the pub credential
       # file so `dart pub publish` can exchange it with pub.dev without
       # any interactive auth. Without this step, publish falls through
       # to the Google OAuth prompt and hangs forever.
       - name: Set up Dart (trusted publishing)
-        uses: dart-lang/setup-dart@v1
+        uses: dart-lang/setup-dart@cee4e449d4fea02e63936d7de06aebedcd436e91 # v1
 
       # --no-example: example/ is a Flutter app and needs the Flutter SDK.
       - name: Install dependencies
