@@ -51,10 +51,10 @@ jobs:
           fi
 
       - name: Check out code
-        uses: actions/checkout@v6
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
 
       - name: Set up Dart (stable)
-        uses: dart-lang/setup-dart@v1
+        uses: dart-lang/setup-dart@cee4e449d4fea02e63936d7de06aebedcd436e91 # v1
 
       # --no-example: example/ is a Flutter app and needs the Flutter SDK.
       - name: Install dependencies
@@ -128,7 +128,7 @@ jobs:
 
       - name: Open PR with refreshed data
         if: steps.diff.outputs.changed == 'true'
-        uses: peter-evans/create-pull-request@v8
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8
         with:
           branch: chore/refresh-bank-codes
           title: 'chore: refresh bank-code datasets'
