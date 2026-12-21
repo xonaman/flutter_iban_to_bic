@@ -99,11 +99,27 @@ jobs:
           fi
           echo "Example lockfile matches package version: $expected_version"
 
+      # Keep tracking stable. The composite installer loads actions/cache by
+      # tag even when its own reference is pinned, which SHA policy rejects.
       - name: Set up Flutter (stable)
-        uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
+        run: |
+          sdk="$RUNNER_TEMP/flutter"
+          git clone --depth 1 --branch stable https://github.com/flutter/flutter.git "$sdk"
+          echo "$sdk/bin" >> "$GITHUB_PATH"
+          echo "FLUTTER_ROOT=$sdk" >> "$GITHUB_ENV"
+          echo "FLUTTER_SHA=$(git -C "$sdk" rev-parse HEAD)" >> "$GITHUB_ENV"
+
+      - name: Cache Flutter artifacts
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
-          channel: stable
-          cache: true
+          path: ${{ runner.temp }}/flutter/bin/cache
+          key: flutter-${{ runner.os }}-${{ runner.arch }}-${{ env.FLUTTER_SHA }}
+
+      - name: Cache example packages
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ~/.pub-cache
+          key: pub-${{ runner.os }}-${{ runner.arch }}-${{ env.FLUTTER_SHA }}-${{ hashFiles('example/pubspec.lock') }}
 
       - name: Install dependencies
         working-directory: example
