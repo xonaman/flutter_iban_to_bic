@@ -109,17 +109,28 @@ jobs:
           echo "FLUTTER_ROOT=$sdk" >> "$GITHUB_ENV"
           echo "FLUTTER_SHA=$(git -C "$sdk" rev-parse HEAD)" >> "$GITHUB_ENV"
 
-      - name: Cache Flutter artifacts
+      # Keep the tool snapshot, its package configuration and the packages
+      # it references together. Never restore the Flutter source checkout.
+      - name: Cache Flutter artifacts and Pub packages
+        id: flutter-cache
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
-          path: ${{ runner.temp }}/flutter/bin/cache
-          key: flutter-${{ runner.os }}-${{ runner.arch }}-${{ env.FLUTTER_SHA }}
+          path: |
+            ${{ runner.temp }}/flutter/bin/cache
+            ${{ runner.temp }}/flutter/packages/flutter_tools/pubspec.lock
+            ${{ runner.temp }}/flutter/packages/flutter_tools/.dart_tool/package_config.json
+            ~/.pub-cache
+          key: flutter-pub-${{ runner.os }}-${{ runner.arch }}-${{ env.FLUTTER_SHA }}-${{ hashFiles('example/pubspec.lock') }}
 
-      - name: Cache example packages
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: ~/.pub-cache
-          key: pub-${{ runner.os }}-${{ runner.arch }}-${{ env.FLUTTER_SHA }}-${{ hashFiles('example/pubspec.lock') }}
+      # shared.sh compares mtimes. The freshly cloned pubspec is newer than
+      # the restored lock even though both belong to the same SDK commit.
+      - name: Reuse the matching Flutter tool snapshot
+        if: steps.flutter-cache.outputs.cache-hit == 'true'
+        run: |
+          tools="$FLUTTER_ROOT/packages/flutter_tools"
+          if [[ -s "$tools/pubspec.lock" && -s "$tools/.dart_tool/package_config.json" ]]; then
+            touch "$tools/pubspec.lock"
+          fi
 
       - name: Install dependencies
         working-directory: example
