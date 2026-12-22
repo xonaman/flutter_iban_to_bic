@@ -43,6 +43,23 @@ void main() {
       }
     });
 
+    test('resolves the new Luxembourg bank codes', () {
+      const Map<String, (String, String)> cases = <String, (String, String)>{
+        '717': ('INGBLULLXXX', 'ING LUXEMBOURG S.A.'),
+        '809': ('ATITLUL2XXX', 'AIEU SERVICES LIMITED S.A.'),
+        '818': ('LILRLUL2XXX', 'LIANLIAN EUROPE S.A.'),
+        '820': ('DTLULULLXXX', 'dtcpay Luxembourg S.A.'),
+      };
+      for (final MapEntry<String, (String, String)> entry in cases.entries) {
+        final String iban = _buildValidIban('LU', entry.key, 20);
+        final IbanLookupResult result = ibanToBic(iban);
+        expect(result, isA<BicFound>(), reason: entry.key);
+        final Bic bic = (result as BicFound).bic;
+        expect(bic.value, entry.value.$1, reason: entry.key);
+        expect(bic.bankName, entry.value.$2, reason: entry.key);
+      }
+    });
+
     test('rejects invalid checksum with a specific reason', () {
       final IbanLookupResult result = ibanToBic('DE00 5001 0517 9423 8144 35');
       expect(result, isA<InvalidIban>());
