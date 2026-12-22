@@ -56,10 +56,10 @@
   "LU": {
     "publisher": "ABBL, Luxembourg register of IBAN/BIC codes",
     "sourceUrl": "https://office-membernet.abbl.lu/newDocRequest/JG777467DE356F72764N57H635867MFP/ABBL_LuxembourgRegisterofIBANBICCodes392.xlsx",
-    "retrievedOn": "2026-11-16",
+    "retrievedOn": "2026-12-21",
     "effectiveFrom": null,
     "validUntil": null,
-    "sha256": "40976e231f53f10eba86b5b97edcf695b76bce53a77788a4d6817618f33a3cbb",
+    "sha256": "9cf1da9f1ae57fd2133ef379673a11f634ea5213e1de1c7d92b6ed7778e8d3cd",
     "notes": "The spreadsheet states no date."
   },
   "NL": {

@@ -121,6 +121,7 @@
 {"code":"714","bic":"IBNXLULMXXX","bankName":"COMO DL S.A.","bankShortName":"COMO DL S.A."}
 {"code":"715","bic":"VVIDLU22","bankName":"VIVID MONEY S.A.","bankShortName":"VIVID MONEY S.A."}
 {"code":"716","bic":"MOLULU55","bankName":"3S Money (Luxembourg) S.A.","bankShortName":"3S Money (Luxembourg) S.A."}
+{"code":"717","bic":"INGBLULLXXX","bankName":"ING LUXEMBOURG S.A.","bankShortName":"ING LUXEMBOURG S.A."}
 {"code":"728","bic":"CNVELUL2XXX","bankName":"Convera Europe S.A.","bankShortName":"Convera Europe S.A."}
 {"code":"751","bic":"PPLXLUL2","bankName":"PayPal (Europe) S.à r.l. et Cie, S.C.A.","bankShortName":"PayPal (Europe) S.à r.l. et Cie, S.C.A."}
 {"code":"777","bic":"MUGCLULX","bankName":"Mitsubishi UFJ Investor Services & Banking (Luxembourg) S.A.","bankShortName":"Mitsubishi UFJ Investor Services & Banking (Luxembourg) S.A."}
@@ -128,9 +129,12 @@
 {"code":"802","bic":"SATYLUL1SRV","bankName":"Satispay Europe S.A.","bankShortName":"Satispay Europe S.A."}
 {"code":"805","bic":"MAGYLUL1","bankName":"MANGOPAY S.A.","bankShortName":"MANGOPAY S.A."}
 {"code":"807","bic":"SSWILUL1","bankName":"Wallee Europe S.A.","bankShortName":"Wallee Europe S.A."}
+{"code":"809","bic":"ATITLUL2XXX","bankName":"AIEU SERVICES LIMITED S.A.","bankShortName":"AIEU SERVICES LIMITED S.A."}
 {"code":"810","bic":"SATYLUL1XXX","bankName":"Satispay Europe S.A.","bankShortName":"Satispay Europe S.A."}
 {"code":"814","bic":"PGPGLULL","bankName":"PingPong Europe S.A.","bankShortName":"PingPong Europe S.A."}
 {"code":"815","bic":"VVIDLUL2","bankName":"VIVID MONEY S.A.","bankShortName":"VIVID MONEY S.A."}
 {"code":"816","bic":"MOLULU22","bankName":"3S Money (Luxembourg) S.A.","bankShortName":"3S Money (Luxembourg) S.A."}
+{"code":"818","bic":"LILRLUL2XXX","bankName":"LIANLIAN EUROPE S.A.","bankShortName":"LIANLIAN EUROPE S.A."}
+{"code":"820","bic":"DTLULULLXXX","bankName":"dtcpay Luxembourg S.A.","bankShortName":"dtcpay Luxembourg S.A."}
 {"code":"998","bic":"BEILLULL","bankName":"Banque Européenne d'Investissement","bankShortName":"Banque Européenne d'Investissement"}
 {"code":"999","bic":"BCLXLULL","bankName":"Banque Centrale du Luxembourg","bankShortName":"Banque Centrale du Luxembourg"}

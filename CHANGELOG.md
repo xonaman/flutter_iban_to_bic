@@ -4,6 +4,9 @@
   7 December 2026 through 7 March 2027.
 * Update the BIC for BAWAG Germany (bank code `20130600`) from
   `BARCDEHAXXX` to `SWBSDEHAXXX`. Add one bank code and remove two.
+* Refresh the bundled Luxembourg bank codes from the ABBL register
+  retrieved on 21 December 2026. Add bank codes `717`, `809`, `818`
+  and `820` (136 to 140 codes; no removals or changes).
 
 ## 3.0.0
 
