@@ -99,11 +99,38 @@ jobs:
           fi
           echo "Example lockfile matches package version: $expected_version"
 
+      # Keep tracking stable. The composite installer loads actions/cache by
+      # tag even when its own reference is pinned, which SHA policy rejects.
       - name: Set up Flutter (stable)
-        uses: subosito/flutter-action@65e5822761c45b7f5db6a348c78e39e77e3ff2dc # v2
+        run: |
+          sdk="$RUNNER_TEMP/flutter"
+          git clone --depth 1 --branch stable https://github.com/flutter/flutter.git "$sdk"
+          echo "$sdk/bin" >> "$GITHUB_PATH"
+          echo "FLUTTER_ROOT=$sdk" >> "$GITHUB_ENV"
+          echo "FLUTTER_SHA=$(git -C "$sdk" rev-parse HEAD)" >> "$GITHUB_ENV"
+
+      # Keep the tool snapshot, its package configuration and the packages
+      # it references together. Never restore the Flutter source checkout.
+      - name: Cache Flutter artifacts and Pub packages
+        id: flutter-cache
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
-          channel: stable
-          cache: true
+          path: |
+            ${{ runner.temp }}/flutter/bin/cache
+            ${{ runner.temp }}/flutter/packages/flutter_tools/pubspec.lock
+            ${{ runner.temp }}/flutter/packages/flutter_tools/.dart_tool/package_config.json
+            ~/.pub-cache
+          key: flutter-pub-${{ runner.os }}-${{ runner.arch }}-${{ env.FLUTTER_SHA }}-${{ hashFiles('example/pubspec.lock') }}
+
+      # shared.sh compares mtimes. The freshly cloned pubspec is newer than
+      # the restored lock even though both belong to the same SDK commit.
+      - name: Reuse the matching Flutter tool snapshot
+        if: steps.flutter-cache.outputs.cache-hit == 'true'
+        run: |
+          tools="$FLUTTER_ROOT/packages/flutter_tools"
+          if [[ -s "$tools/pubspec.lock" && -s "$tools/.dart_tool/package_config.json" ]]; then
+            touch "$tools/pubspec.lock"
+          fi
 
       - name: Install dependencies
         working-directory: example
