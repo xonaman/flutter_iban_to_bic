@@ -64,6 +64,39 @@ void main() {
       expect(ing.bankLocation, 'Frankfurt am Main');
     });
 
+    test('filters deleted main records but retains active shared BICs', () {
+      String record(
+        String code,
+        String change, {
+        bool active = true,
+        String planned = '0',
+      }) => _row(
+        blz: code,
+        active: active,
+        name: 'Test Bank',
+        postcode: '65359',
+        city: 'Geisenheim',
+        shortName: 'Test Bank',
+        bic: 'GENODE51RGG',
+        change: change,
+        planned: planned,
+      );
+      final String text = <String>[
+        record('51091500', 'M'),
+        record('51091501', 'D'),
+        record('51091500', 'D', active: false),
+        record('51091502', 'A'),
+        record('51091503', 'U', planned: '1'),
+        record('51091504', 'U').substring(0, 150),
+      ].join('\n');
+      final Map<String, BankEntry> parsed = parseBundesbankBlz(text);
+      expect(
+        parsed.keys,
+        unorderedEquals(<String>['51091500', '51091502', '51091503']),
+      );
+      expect(parsed['51091500']!.bic, 'GENODE51RGG');
+    });
+
     test('tolerates short/garbled lines without crashing', () {
       final String text = <String>[
         'too short',
@@ -641,6 +674,8 @@ String _row({
   required String city,
   required String shortName,
   required String bic,
+  String change = 'U',
+  String planned = '0',
 }) {
   assert(blz.length == 8);
   final StringBuffer sb = StringBuffer()
@@ -651,6 +686,10 @@ String _row({
     ..write(city.padRight(35).substring(0, 35))
     ..write(shortName.padRight(27).substring(0, 27))
     ..write(''.padRight(5)) // PAN
-    ..write(bic.padRight(11).substring(0, 11));
+    ..write(bic.padRight(11).substring(0, 11))
+    ..write('00000000') // check digit method and record number
+    ..write(change)
+    ..write(planned)
+    ..write('00000000'); // successor BLZ
   return sb.toString();
 }

@@ -1808,7 +1808,6 @@
 {"code":"51089410","bic":"DRESDEFFI20","bankName":"Commerzbank vormals Dresdner Bank ITGK","bankShortName":"Commerzbank Wiesbad. ITGK","bankPostcode":"65012","bankLocation":"Wiesbaden"}
 {"code":"51090000","bic":"WIBADE5WXXX","bankName":"Wiesbadener Volksbank","bankShortName":"Wiesbadener Volksbank","bankPostcode":"65050","bankLocation":"Wiesbaden"}
 {"code":"51091500","bic":"GENODE51RGG","bankName":"Rheingauer Volksbank -alt-","bankShortName":"Rheingauer Volksbank -alt-","bankPostcode":"65359","bankLocation":"Geisenheim"}
-{"code":"51091501","bic":"GENODE51RGG","bankName":"Rheingauer Volksbank (Gf GAA)","bankShortName":"Rheingauer Voba (Gf GAA)","bankPostcode":"65366","bankLocation":"Geisenheim"}
 {"code":"51140029","bic":"COBADEFFXXX","bankName":"Commerzbank","bankShortName":"Commerzbank Limburg Lahn","bankPostcode":"65549","bankLocation":"Limburg"}
 {"code":"51150018","bic":"HELADEF1LIM","bankName":"Kreissparkasse Limburg","bankShortName":"Kr Spk Limburg","bankPostcode":"65534","bankLocation":"Limburg"}
 {"code":"51151919","bic":"HELADEF1WEI","bankName":"Kreissparkasse Weilburg","bankShortName":"Kr Spk Weilburg","bankPostcode":"35773","bankLocation":"Weilburg"}
