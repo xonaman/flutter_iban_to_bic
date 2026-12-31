@@ -43,6 +43,26 @@ void main() {
       }
     });
 
+    test(
+      'rejects the deleted German code, preserving its active shared BIC',
+      () {
+        final IbanLookupResult deleted = ibanToBic(
+          _buildValidIban('DE', '51091501', 22),
+        );
+        expect(deleted, isA<UnknownBank>());
+        final IbanLookupResult active = ibanToBic(
+          _buildValidIban('DE', '51091500', 22),
+        );
+        expect(active, isA<BicFound>());
+        expect((active as BicFound).bic.value, 'GENODE51RGG');
+        final IbanLookupResult bawag = ibanToBic(
+          _buildValidIban('DE', '20130600', 22),
+        );
+        expect(bawag, isA<BicFound>());
+        expect((bawag as BicFound).bic.value, 'SWBSDEHAXXX');
+      },
+    );
+
     test('resolves the new Luxembourg bank codes', () {
       const Map<String, (String, String)> cases = <String, (String, String)>{
         '717': ('INGBLULLXXX', 'ING LUXEMBOURG S.A.'),

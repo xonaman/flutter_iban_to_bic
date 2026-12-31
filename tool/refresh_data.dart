@@ -385,8 +385,11 @@ String? findBundesbankBlzTxtUrl(String html) {
 Map<String, BankEntry> parseBundesbankBlz(String text) {
   final Map<String, BankEntry> result = <String, BankEntry>{};
   for (final String line in const LineSplitter().convert(text)) {
-    if (line.length < 150) continue;
+    if (line.length < 159) continue; // requires the change indicator
     if (line.substring(8, 9) != '1') continue; // only main records
+    // Field 11 (column 159) marks deleted records, even with a BIC. Field 12
+    // instead marks planned deletions; those bank codes remain valid today.
+    if (line[158] == 'D') continue;
 
     final String blz = line.substring(0, 8).trim();
     final String name = line.substring(9, 67).trim();
